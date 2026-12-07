@@ -54,6 +54,7 @@
         ['Вкус',product.taste],['Горечь',product.ibu],['Особенности производства',product.brewing],
         ['Температура подачи',product.serving],['Сочетания с блюдами',product.pairing]
       );
+      if(!isWine && !isBeer) fields.push(['Рекомендации по подаче',product.pairing]);
       for(const [label,value] of fields) {
         if(value == null || value === '') continue;
         const row=V.element('div','spec');

@@ -141,11 +141,22 @@
     "style": "сухое",
     "year": 2023,
     "id": 878,
-    "name_en": "",
+    "name_en": "Nittnaus Pinot Noir Selection",
     "price": 2140.0,
     "image": null,
     "inventory_key": "564b76702e422163dfeb14f8858256369fe5b7b59d32bb8330b0b8f98d0b653a",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "country": "Австрия",
+    "region": "Бургенланд",
+    "volume": "0,75 л",
+    "grape": "Пино нуар",
+    "aroma": "Малина, сладкая вишня и лёгкая нота кофе.",
+    "taste": "Шелковистое, с заметными для пино нуара танинами и длительным ягодным послевкусием.",
+    "pairing": "Утиная грудка, запечённая курица или грибное ризотто.",
+    "characteristic_sources": [
+      "https://www.nittnaus.net/wp-content/uploads/2025/05/Pinot-Noir-Selection-2023-1.pdf"
+    ],
+    "description": "Вино красное сухое. Австрия · Бургенланд."
   },
   {
     "id": 18,
@@ -819,17 +830,24 @@
   {
     "id": 82,
     "name_ru": "Гави дель Комуне ди Гави Карло",
-    "name_en": "",
+    "name_en": "Gavi del Comune di Gavi Carlo",
     "type": "wine",
     "color": "белое",
     "style": "сухое",
     "price": 3190.0,
-    "image": null,
+    "image": "DEC-20261205-82.webp",
     "kind": "Вино",
     "volume": "0,75 л",
     "country": "Италия",
     "inventory_key": "f58468d7d3914657c34f6a9c324ac40982207d3eab6273701a6a92094f4a80cc",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "grape": "Кортезе",
+    "region": "Пьемонт",
+    "pairing": "Морепродукты, белая рыба или лёгкое ризотто.",
+    "characteristic_sources": [
+      "https://www.vino-cape.ru/catalog/wine/white-wine/wine_gavi_del_comune_di_gavi_carlo"
+    ],
+    "description": "Вино белое сухое. Италия · Пьемонт."
   },
   {
     "id": 84,
@@ -861,7 +879,9 @@
     "price": 360.0,
     "image": null,
     "inventory_key": "a20380a70ad1e438306904a8c3778a2ddc021ef6adf41a6fa5474d2a05bbaafc",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Намазка для тостов и закусок.",
+    "pairing": "На поджаренный хлеб или крекеры. Можно добавить корнишоны."
   },
   {
     "id": 86,
@@ -910,9 +930,14 @@
     "id": 880,
     "name_en": "",
     "price": 340.0,
-    "image": null,
+    "image": "DEC-20261205-880.webp",
     "inventory_key": "2961cadd74fd5d53e3e4d2cc948dcdc6cae1ec3691692068dd9e7daa9502cb3e",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "characteristic_sources": [
+      "https://www.delikateska.ru/product/15796"
+    ],
+    "description": "Мясная закуска для нарезки.",
+    "pairing": "На мясную тарелку с оливками, хлебом и полутвёрдым сыром."
   },
   {
     "id": 87,
@@ -965,7 +990,9 @@
     "price": 210.0,
     "image": null,
     "inventory_key": "8385e26910b402068f02e3ab89585fec4a3850ab8b5dd3b371ab3b7d1fed2fab",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Безалкогольный напиток в упаковке 0,33 л.",
+    "pairing": "Подавать охлаждённым. Подойдёт к лёгким закускам или для безалкогольного коктейля."
   },
   {
     "id": 90,
@@ -999,7 +1026,9 @@
     "price": 1990.0,
     "image": null,
     "inventory_key": "7b30a93c028958ddc183acaac6039f04c089076f43db7d04ddda386249d8dff1",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Вино белое сухое. Новая Зеландия.",
+    "pairing": "Белая рыба, морепродукты или овощное ризотто."
   },
   {
     "id": 93,
@@ -1645,7 +1674,9 @@
     "price": 340.0,
     "image": null,
     "inventory_key": "77d73a2e2e01be1fc958a7e0fdf5b63793369576818478c956fc5175e773d772",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Мясная закуска для нарезки.",
+    "pairing": "На мясную тарелку с оливками, хлебом и полутвёрдым сыром."
   },
   {
     "id": 144,
@@ -1768,9 +1799,14 @@
     "id": 884,
     "name_en": "",
     "price": 270.0,
-    "image": null,
+    "image": "DEC-20261205-884.webp",
     "inventory_key": "783d7d9a2b82ce8fa23319b1156ffe388d27f03be7b2301f37b255b30516b966",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "characteristic_sources": [
+      "https://mechtagurmana.com/catalog/soft/krem-syr-slivochnyj-pashtet-domashnyaya-ptica/"
+    ],
+    "description": "Намазка для тостов и закусок.",
+    "pairing": "На поджаренный хлеб или крекеры. Можно добавить корнишоны."
   },
   {
     "id": 152,
@@ -1801,9 +1837,14 @@
     "id": 885,
     "name_en": "",
     "price": 1190.0,
-    "image": null,
+    "image": "DEC-20261205-885.webp",
     "inventory_key": "469b33b4cf96e3c032f96a49bb91c93805e4e73a159693177c8bf8473b0c6a16",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "characteristic_sources": [
+      "https://decanter.ru/product/humming-tree-white-semi-sweet-2025-id276321"
+    ],
+    "description": "Вино белое полусладкое. ЮАР.",
+    "pairing": "Фруктовая тарелка и мягкие сыры."
   },
   {
     "id": 594,
@@ -1850,9 +1891,14 @@
     "id": 886,
     "name_en": "",
     "price": 1190.0,
-    "image": null,
+    "image": "DEC-20261205-886.webp",
     "inventory_key": "1185f74c821b6635d8aa7b0bb253a9c6c6e3c6883cde260121b15a7a3d9236e1",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "characteristic_sources": [
+      "https://decanter.ru/product/humming-tree-red-semi-sweet-2026-id276322"
+    ],
+    "description": "Вино красное полусладкое. ЮАР.",
+    "pairing": "Сыры мягкого вкуса или ягодные закуски."
   },
   {
     "id": 595,
@@ -2257,11 +2303,14 @@
     "volume": "0,33 л",
     "country": "Бельгия",
     "id": 887,
-    "name_en": "",
+    "name_en": "Petrus Blond",
     "price": 460.0,
     "image": null,
     "inventory_key": "58185d868d86651c4eb04a7647aa5c4cd4cc3d53b7519b9ba786fde97fae4b89",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "beer_style": "Бельгийский блонд-эль",
+    "pairing": "Запечённая курица или полутвёрдый сыр.",
+    "description": "Бельгийский блонд-эль."
   },
   {
     "id": 183,
@@ -2349,7 +2398,9 @@
     "price": 1990.0,
     "image": null,
     "inventory_key": "72e35cf74754eb7cb7ac56ae95cda381c2fb51c30070b18d77d2788de22f1dce",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Вино белое сухое. Новая Зеландия.",
+    "pairing": "Белая рыба, морепродукты или овощное ризотто."
   },
   {
     "id": 601,
@@ -2381,9 +2432,14 @@
     "id": 889,
     "name_en": "",
     "price": 990.0,
-    "image": null,
+    "image": "DEC-20261205-889.webp",
     "inventory_key": "738d3e9ebefd0222558a1775f7ebc8e803ead47e94284f1774fcf6a95b5da5cd",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "characteristic_sources": [
+      "https://www.diawine.com.br/vinho-alta-vista-estate-premium-malbec-tinto-375ml-4686-1"
+    ],
+    "description": "Вино красное сухое. Аргентина.",
+    "pairing": "Блюда из запечённого мяса, грибы или полутвёрдые сыры."
   },
   {
     "id": 602,
@@ -2570,9 +2626,14 @@
     "id": 890,
     "name_en": "",
     "price": 1540.0,
-    "image": null,
+    "image": "DEC-20261205-890.webp",
     "inventory_key": "949404b9952e0df385ad18f1560922eea4839f62542ba006f08a53d8ffa4bca4",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "characteristic_sources": [
+      "https://decanter.ru/product/dezzani-bricco-gaiano-moscato-d-asti-id252753"
+    ],
+    "description": "Игристое вино белое сладкое. Италия.",
+    "pairing": "Подавать охлаждённым к фруктам или лёгкой выпечке."
   },
   {
     "id": 206,
@@ -2605,7 +2666,9 @@
     "price": 550.0,
     "image": null,
     "inventory_key": "003f50bfcde36d410fdac869c919900b57be21a2bd2389e1c16742594fb0ebf2",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Игристое вино белое брют. Россия.",
+    "pairing": "Подавать охлаждённым к антипасти, лёгким закускам или молодым сырам."
   },
   {
     "id": 207,
@@ -2637,24 +2700,33 @@
     "id": 892,
     "name_en": "",
     "price": 550.0,
-    "image": null,
+    "image": "DEC-20261205-892.webp",
     "inventory_key": "f1e8a26e1955fbd6719a15e69edeff9e3d63debe0bb1fb95f4f6c2dad9cbabe6",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "characteristic_sources": [
+      "https://krymwine.ru/catalog/igristye-vina/vino_igristoe_estellar_rozovoe_bryut.html"
+    ],
+    "description": "Игристое вино розовое брют. Россия.",
+    "pairing": "Подавать охлаждённым к антипасти, лёгким закускам или молодым сырам."
   },
   {
     "id": 132,
     "name_ru": "Рауль Клерже Бургонь Шардоне",
-    "name_en": "Chardonnay",
+    "name_en": "Raoul Clerget Bourgogne Chardonnay",
     "type": "wine",
     "color": "белое",
     "style": "сухое",
     "price": 3140.0,
-    "image": null,
+    "image": "Вино белое сухое. Рауль Клерже Бургонь Шардоне. 0,75л. Франция,Бургундия.jpg",
     "kind": "Вино",
     "volume": "0,75 л",
     "country": "Франция",
     "inventory_key": "99f28e4653ba30780cdd8d3308b26438c0f922482e04fce2819945024b1a1759",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "grape": "Шардоне",
+    "region": "Бургундия",
+    "pairing": "Птица в сливочном соусе, запечённая белая рыба или мягкий сыр.",
+    "description": "Вино белое сухое. Франция · Бургундия."
   },
   {
     "id": 787,
@@ -2702,11 +2774,17 @@
     "volume": "0,33 л",
     "country": "Япония",
     "id": 893,
-    "name_en": "",
+    "name_en": "Sapporo Premium",
     "price": 340.0,
-    "image": null,
+    "image": "DEC-20261205-893.webp",
     "inventory_key": "312a3327b5a0b7af0c985314ffd82d74a868a4129024fd3f4194b7c19e872503",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "beer_style": "Светлый лагер",
+    "pairing": "Суши, темпура или жареная рыба.",
+    "characteristic_sources": [
+      "https://pivovoz.ru/arhiv/sapporo-premium-svetloe-033-l-h-24-47.html"
+    ],
+    "description": "Светлый лагер."
   },
   {
     "id": 164,
@@ -2889,9 +2967,14 @@
     "id": 894,
     "name_en": "",
     "price": 2840.0,
-    "image": null,
+    "image": "DEC-20261205-894.webp",
     "inventory_key": "1eb64bf6cda4bbd9935f8ea602956aadcad3c7729d709bf9edd84b281fd1f204",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "characteristic_sources": [
+      "https://decanter.ru/product/raoul-clerget-beaujolais-villages-2024-id275801"
+    ],
+    "description": "Вино красное сухое. Франция.",
+    "pairing": "Блюда из запечённого мяса, грибы или полутвёрдые сыры."
   },
   {
     "id": 228,
@@ -3459,7 +3542,9 @@
     "price": 1990.0,
     "image": null,
     "inventory_key": "1fd78587b62fdb6c2cf6a75fe83ff3cff673d8314747f5b4c66895f3d8042d05",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Вино красное сухое. ЮАР.",
+    "pairing": "Блюда из запечённого мяса, грибы или полутвёрдые сыры."
   },
   {
     "id": 794,
@@ -3509,7 +3594,9 @@
     "price": 9792.0,
     "image": null,
     "inventory_key": "195990c83d95ddca5cdd0ba3bfd9ee4cc4f795592bef205582e09a0ea800e934",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Набор из шести универсальных бокалов по 500 мл.",
+    "pairing": "Для подачи белого, красного и розового вина."
   },
   {
     "id": 619,
@@ -3863,7 +3950,9 @@
     "price": 16224.0,
     "image": null,
     "inventory_key": "d872c10f3cf51a560985c46603b4ebec47aacfecc7142338e3a5759726ec21a4",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Вино красное сухое. Аргентина.",
+    "pairing": "Блюда из запечённого мяса, грибы или полутвёрдые сыры."
   },
   {
     "id": 633,
@@ -4027,9 +4116,14 @@
     "id": 897,
     "name_en": "",
     "price": 260.0,
-    "image": null,
+    "image": "DEC-20261205-897.webp",
     "inventory_key": "e4adefe104b04318a756e5f68526bc9b6c804415d0bde9448cd0287ca6bb6951",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "characteristic_sources": [
+      "https://apeti.ru/product/pate_iz_utinogo_myasa_paterria_90g.html"
+    ],
+    "description": "Намазка для тостов и закусок.",
+    "pairing": "На поджаренный хлеб или крекеры. Можно добавить корнишоны."
   },
   {
     "id": 637,
@@ -4206,7 +4300,9 @@
     "price": 3531.0,
     "image": null,
     "inventory_key": "09c8b1cc18b2f03ee50a34b6d16aae51cd059e8f3791564d60a419b4f3bb8be8",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Вино белое сухое.",
+    "pairing": "Белая рыба, морепродукты или овощное ризотто."
   },
   {
     "id": 109,
@@ -4646,7 +4742,9 @@
     "price": 1490.0,
     "image": null,
     "inventory_key": "ca18c7cb2fd29829adef6b167a5cfc2c3459f6d55bcbe664ff1fa2a37be9a4ec",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Вино красное сухое. Аргентина.",
+    "pairing": "Блюда из запечённого мяса, грибы или полутвёрдые сыры."
   },
   {
     "id": 648,
@@ -4773,7 +4871,9 @@
     "price": 1790.0,
     "image": null,
     "inventory_key": "5ce72f1781570599589a853e92508776d34e50c4e56470985811951f6b3ae28a",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Вино красное сухое. Италия.",
+    "pairing": "Блюда из запечённого мяса, грибы или полутвёрдые сыры."
   },
   {
     "id": 335,
@@ -5139,11 +5239,16 @@
     "volume": "0,2 л",
     "country": "Россия",
     "id": 900,
-    "name_en": "",
+    "name_en": "The Gardenist Grapefruit Tonic Water",
     "price": 199.0,
-    "image": null,
+    "image": "DEC-20261205-900.webp",
     "inventory_key": "7bc3883df7efd9aa6c4f13205a76df0c051db64ff65f6f784b87cce8b38da2e3",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Грейпфрутовый тоник The Gardenist.",
+    "pairing": "Подать со льдом и долькой грейпфрута или использовать в «Паломе».",
+    "characteristic_sources": [
+      "https://thegardenist.ru/tonics/grapefruit-tonic-water"
+    ]
   },
   {
     "id": 465,
@@ -5264,9 +5369,14 @@
     "id": 901,
     "name_en": "",
     "price": 1490.0,
-    "image": null,
+    "image": "DEC-20261205-901.webp",
     "inventory_key": "f09e1ae4435149a84a85a60ada3e24a21ecb25c7143cf7caad9d09719ec3c0c7",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "characteristic_sources": [
+      "https://vitrinavin.ru/product/Castellani-Maturo-Primitivo-Puglia-IGT-2022/"
+    ],
+    "description": "Вино красное полусухое.",
+    "pairing": "Блюда из запечённого мяса, грибы или полутвёрдые сыры."
   },
   {
     "id": 360,
@@ -5439,7 +5549,9 @@
     "price": 630.0,
     "image": null,
     "inventory_key": "22ac483b43858b5eb0182e250e1307c7c6a75ff3de7de80a1dff787a6c1ea198",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Выдержанный твёрдый сыр.",
+    "pairing": "На сырную тарелку или к крекерам и орехам."
   },
   {
     "id": 515,
@@ -5528,7 +5640,9 @@
     "price": 210.0,
     "image": null,
     "inventory_key": "59719fe44bc9448d9a8037753ee2e79b2aa92f0ad0b5ca7dc5935293626ff4f3",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Мясная закуска для нарезки.",
+    "pairing": "На мясную тарелку с оливками, хлебом и полутвёрдым сыром."
   },
   {
     "id": 669,
@@ -5872,7 +5986,9 @@
     "price": 2990.0,
     "image": null,
     "inventory_key": "ad86aa65e99c17649864103be2ebb26475a2d9b0c90d678bd2b6f5bfebe35b32",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Игристое вино белое брют. Франция.",
+    "pairing": "Подавать охлаждённым к антипасти, лёгким закускам или молодым сырам."
   },
   {
     "id": 390,
@@ -6084,7 +6200,9 @@
     "volume": "0,25 л",
     "country": "Ирак",
     "inventory_key": "73734b361e7e893a51c504259a896e13fac54765e38016eddf0e5ba7742fddfd",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Безалкогольный напиток в упаковке 0,25 л.",
+    "pairing": "Подавать охлаждённым. Подойдёт к лёгким закускам или для безалкогольного коктейля."
   },
   {
     "id": 682,
@@ -6231,26 +6349,42 @@
     "volume": "0,33 л",
     "country": "Россия",
     "id": 904,
-    "name_en": "",
+    "name_en": "Gletcher Cynic",
     "price": 510.0,
-    "image": null,
+    "image": "DEC-20261205-904.webp",
     "inventory_key": "51a8e7ba9af72bbf2f0d817f5bf11c6d8d256f67f843f45a9485dbcd444484e1",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "beer_style": "Российский имперский стаут",
+    "abv": "12%",
+    "ibu": "35 IBU",
+    "pairing": "Десерты с горьким шоколадом или выдержанный голубой сыр.",
+    "characteristic_sources": [
+      "https://russiancraftbeer.ru/beers/cynic",
+      "https://rusbeershop.ru/catalog/beer-78130/"
+    ],
+    "description": "Российский имперский стаут."
   },
   {
     "id": 249,
     "name_ru": "Ле Жамель Сира",
-    "name_en": "",
+    "name_en": "Les Jamelles Syrah",
     "type": "wine",
     "color": "красное",
     "style": "сухое",
     "price": 2240.0,
-    "image": null,
+    "image": "DEC-20261205-249.webp",
     "kind": "Вино",
     "volume": "0,75 л",
     "country": "Франция",
     "inventory_key": "4e226191b05d28cc6310f0f3d37163d24e2d3ccff0a7dae3a874cc6353b742b5",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "grape": "Сира",
+    "region": "Лангедок",
+    "pairing": "Баранина, колбаски на гриле или рагу.",
+    "characteristic_sources": [
+      "https://moivinoteki.ru/item/les-jamelles-syrah.htm"
+    ],
+    "description": "Вино красное сухое. Франция · Лангедок."
   },
   {
     "id": 684,
@@ -6355,9 +6489,14 @@
     "id": 905,
     "name_en": "",
     "price": 300.0,
-    "image": null,
+    "image": "DEC-20261205-905.webp",
     "inventory_key": "d208585a1308b1ed98cced149eda4f49b2668a8be5105adb4bfc842de900aeed",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "characteristic_sources": [
+      "https://carrefour.ro/produse/spirale-cu-sare-roland-100g-19-14514237"
+    ],
+    "description": "Хрустящая закуска.",
+    "pairing": "К сырам, дипам и паштетам."
   },
   {
     "name_ru": "Вальдо Ориджине Брют",
@@ -6370,9 +6509,14 @@
     "id": 906,
     "name_en": "",
     "price": 1890.0,
-    "image": null,
+    "image": "DEC-20261205-906.webp",
     "inventory_key": "ebb0168106b73828a0287d77382c8f9a49eeb924b00de0c30c549c6296190542",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "characteristic_sources": [
+      "https://moivinoteki.ru/item/valdo-origine-brut-3.htm"
+    ],
+    "description": "Игристое вино белое брют. Италия.",
+    "pairing": "Подавать охлаждённым к антипасти, лёгким закускам или молодым сырам."
   },
   {
     "id": 688,
@@ -6403,7 +6547,9 @@
     "price": 1790.0,
     "image": null,
     "inventory_key": "d0b8907d45c47be2a538759be9fa9590db5950dc915460acc600ebc0e9855383",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Игристое вино белое брют. Италия.",
+    "pairing": "Подавать охлаждённым к антипасти, лёгким закускам или молодым сырам."
   },
   {
     "id": 421,
@@ -6466,7 +6612,9 @@
     "price": 380.0,
     "image": null,
     "inventory_key": "2df002682f9f5bd4373e9f8e4270ddc8c939c3e3a514cb31bad9940c143485f7",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Выдержанный твёрдый сыр.",
+    "pairing": "На сырную тарелку или к крекерам и орехам."
   },
   {
     "id": 423,
@@ -6528,11 +6676,16 @@
     "color": "",
     "style": "",
     "price": 110.0,
-    "image": null,
+    "image": "DEC-20261205-426.webp",
     "kind": "Сок",
     "volume": "0,2 л",
     "inventory_key": "8f96776c4d17ffcae39e59be50392c75a50dbe1ae3bb23c64adf1b3dae154090",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "characteristic_sources": [
+      "https://www.waterbaikal.ru/il_primo/sok-il-primo-grapefruit-steklo-0-2-litra"
+    ],
+    "description": "Сок в упаковке 0,2 л.",
+    "pairing": "Подавать охлаждённым. Подойдёт к лёгким закускам или для безалкогольного коктейля."
   },
   {
     "id": 639,
@@ -6561,11 +6714,16 @@
     "color": "",
     "style": "",
     "price": 110.0,
-    "image": null,
+    "image": "DEC-20261205-307.webp",
     "kind": "Сок",
     "volume": "0,2 л",
     "inventory_key": "4c83bab26e113264032d5af4248e965451c4d98a87cbdb83e87079d7fbcf481d",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "characteristic_sources": [
+      "https://www.waterbaikal.ru/il_primo/sok-il-primo-orange-steklo-0-2-litra"
+    ],
+    "description": "Сок в упаковке 0,2 л.",
+    "pairing": "Подавать охлаждённым. Подойдёт к лёгким закускам или для безалкогольного коктейля."
   },
   {
     "id": 216,
@@ -6594,11 +6752,16 @@
     "color": "",
     "style": "",
     "price": 110.0,
-    "image": null,
-    "kind": "Сок",
+    "image": "DEC-20261205-120.webp",
+    "kind": "Нектар",
     "volume": "0,2 л",
     "inventory_key": "19180fd7ea26752fd9a7f207ecdc2e0b6544c87e855a3ed5505f1ef865c29941",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Вишнёвый нектар в стеклянной бутылке 0,2 л.",
+    "pairing": "Подать охлаждённым к шоколадному десерту или выпечке.",
+    "characteristic_sources": [
+      "https://www.waterbaikal.ru/il_primo/sok-il-primo-cherry-steklo-0-2-litra"
+    ]
   },
   {
     "id": 427,
@@ -6608,11 +6771,16 @@
     "color": "",
     "style": "",
     "price": 110.0,
-    "image": null,
+    "image": "DEC-20261205-427.webp",
     "kind": "Сок",
     "volume": "0,2 л",
     "inventory_key": "4ada2717307e0ca2a33300d184791930c23b0d3772ab6ce54d555f741ceef979",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Томатный сок IL PRIMO в стеклянной бутылке 0,2 л.",
+    "pairing": "К брускеттам и солёным закускам.",
+    "characteristic_sources": [
+      "https://www.waterbaikal.ru/il_primo/sok-il-primo-tomato-steklo-0-2-litra"
+    ]
   },
   {
     "id": 442,
@@ -6642,9 +6810,14 @@
     "style": "",
     "name_en": "",
     "price": 690.0,
-    "image": null,
+    "image": "DEC-20261205-692.webp",
     "inventory_key": "836bffccf7fc46bc51ad79c57c92e15644a96e3fd72a292aa4225a0aa2799bc9",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "characteristic_sources": [
+      "https://catalog.enotop.ru/product/17029/khamon-podkopchenyy-iz-utinoy-grudki-la-medea-0-060-gr/?catalogCategoryId=13&catalogCategoryName=%D0%9F%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D1%8B&catalogCategoryTranslate=produkty"
+    ],
+    "description": "Мясная закуска для нарезки.",
+    "pairing": "На мясную тарелку с оливками, хлебом и полутвёрдым сыром."
   },
   {
     "id": 621,
@@ -6746,11 +6919,15 @@
     "volume": "0,75 л",
     "country": "Франция",
     "id": 909,
-    "name_en": "",
+    "name_en": "Raoul Clerget Bourgogne Pinot Noir",
     "price": 4290.0,
-    "image": null,
+    "image": "Вино красное сухое. Рауль Клерже БУРГОНЬ ПИНО НУАР. 0,75л. Франция, Бургундия.jpg",
     "inventory_key": "1ffda69a2e345cffedf4b9bd635106b724f54fa9bf7e4789935bd5e497be4949",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "grape": "Пино нуар",
+    "region": "Бургундия",
+    "pairing": "Запечённая утка, грибы или мягкие сыры.",
+    "description": "Вино красное сухое. Франция · Бургундия."
   },
   {
     "id": 433,
@@ -6779,11 +6956,20 @@
     "style": "полусладкое",
     "country": "Грузия",
     "id": 910,
-    "name_en": "",
+    "name_en": "Marani Alazani Valley White",
     "price": 990.0,
-    "image": null,
+    "image": "DEC-20261205-910.webp",
     "inventory_key": "44d017e4508c945368850145639ae40be777532344a5c86a9c6779c6175815e7",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "region": "Кахетия",
+    "volume": "0,75 л",
+    "grape": "Ркацители",
+    "pairing": "Мягкие сыры или фруктовая тарелка. Подавать при 8–10 °C.",
+    "characteristic_sources": [
+      "https://marani.ge/our-wines/marani-alazani-valley-white",
+      "https://moivinoteki.ru/item/marani-alazani-valley-white.htm"
+    ],
+    "description": "Вино белое полусладкое. Грузия · Кахетия."
   },
   {
     "id": 437,
@@ -6815,9 +7001,14 @@
     "id": 911,
     "name_en": "",
     "price": 990.0,
-    "image": null,
+    "image": "DEC-20261205-911.webp",
     "inventory_key": "885d2f487dba6d45418ff7b3cefff680e9c5884217d2f9d3c9908554f4d1a527",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "characteristic_sources": [
+      "https://moivinoteki.ru/item/pinwino-rey-carmenere.htm"
+    ],
+    "description": "Вино красное сухое. Чили.",
+    "pairing": "Блюда из запечённого мяса, грибы или полутвёрдые сыры."
   },
   {
     "id": 439,
@@ -6886,7 +7077,9 @@
     "price": 1590.0,
     "image": null,
     "inventory_key": "5fa79644ca078d31fd088507c961f8bdc689968802abad5ef3dde4868aeb37ab",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Вино белое полусладкое. Германия.",
+    "pairing": "Фруктовая тарелка и мягкие сыры."
   },
   {
     "name_ru": "Ле Винье ди Саммарко Торре Серра Примитиво",
@@ -6901,7 +7094,9 @@
     "price": 1690.0,
     "image": null,
     "inventory_key": "37d8571f466b3d44a45a7f1e960774a3654cdcd0bacc805db7d1ba49eba6a134",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Вино красное полусухое. Италия.",
+    "pairing": "Блюда из запечённого мяса, грибы или полутвёрдые сыры."
   },
   {
     "id": 448,
@@ -6932,9 +7127,14 @@
     "id": 914,
     "name_en": "",
     "price": 1990.0,
-    "image": null,
+    "image": "DEC-20261205-914.webp",
     "inventory_key": "50c207d2363d0a1e0777dec7b7f14cfb6326a95b89f97e69c71aad19784432f4",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "characteristic_sources": [
+      "https://vintage-vine.ru/product/vino-weingut-ra-pfaffl-austrian-cherry/"
+    ],
+    "description": "Вино красное сухое. Австрия.",
+    "pairing": "Блюда из запечённого мяса, грибы или полутвёрдые сыры."
   },
   {
     "id": 681,
@@ -7017,11 +7217,16 @@
     "volume": "0,33 л",
     "country": "Россия",
     "id": 915,
-    "name_en": "",
+    "name_en": "Lapochka Grapefruit & Lemon",
     "price": 210.0,
-    "image": null,
+    "image": "DEC-20261205-915.webp",
     "inventory_key": "1c03151b8ba704b8bfe6cb906543bbebfb5c4ba81d9636d2d6b2fb30ff633eed",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Газированный напиток со вкусом грейпфрута и лимона.",
+    "pairing": "Подать охлаждённым к лёгким закускам.",
+    "characteristic_sources": [
+      "https://bystronom.ru/catalog/napitki-soki-voda/gazirovannye-napitki/gaz-napitok-lapochka-greypfrut-limon-zh-b-0-33l-208290/"
+    ]
   },
   {
     "id": 304,
@@ -7055,7 +7260,9 @@
     "price": 210.0,
     "image": null,
     "inventory_key": "4b125181f2464cc706083472de8ba1a133a3eaa1623f1966e188822b2ce297e9",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Безалкогольный напиток в упаковке 0,33 л.",
+    "pairing": "Подавать охлаждённым. Подойдёт к лёгким закускам или для безалкогольного коктейля."
   },
   {
     "name_ru": "Гордонс",
@@ -7069,7 +7276,9 @@
     "price": 520.0,
     "image": null,
     "inventory_key": "5fd11925400afec091c8d05159004cdb31ba39c61989ae4ab3b76ad0afc1ee87",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Джин.",
+    "pairing": "Подать с тоником и цитрусом."
   },
   {
     "name_ru": "Майбах Шпетбургундер Розе Трокен",
@@ -7081,9 +7290,14 @@
     "id": 918,
     "name_en": "",
     "price": 1360.0,
-    "image": null,
+    "image": "DEC-20261205-918.webp",
     "inventory_key": "384dfde584763f51a99d36f4b416060d304e787b6aff555ed4c98c14afb96de1",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "characteristic_sources": [
+      "https://moivinoteki.ru/item/maybach-spatburgunder-rose-trocken.htm"
+    ],
+    "description": "Вино розовое. Германия.",
+    "pairing": "Лёгкие салаты, креветки и свежие сыры."
   },
   {
     "id": 549,
@@ -7156,11 +7370,20 @@
     "volume": "0,7 л",
     "country": "Ирландия",
     "id": 919,
-    "name_en": "",
+    "name_en": "Jameson Original",
     "price": 3190.0,
-    "image": null,
+    "image": "DEC-20261205-919.webp",
     "inventory_key": "fb4eedeaf68003b85936dee021cc8322a25a21a74b279a17971c51084cc7c54f",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "raw_material": "Ирландский купаж солодового и зернового виски тройной дистилляции.",
+    "aroma": "Лёгкие цветочные ноты, сладкие специи и древесина.",
+    "taste": "Мягкий, с орехом, ванилью, пряностями и оттенком сладкого хереса.",
+    "pairing": "Подать чистым, со льдом или в хайболе с имбирным элем.",
+    "characteristic_sources": [
+      "https://www.jamesonwhiskey.com/en/our-whiskey/jameson-irish-whiskey/",
+      "https://www.theliquorshop.com.sg/products/jameson-irish-whiskey-75cl"
+    ],
+    "description": "Виски · Ирландия."
   },
   {
     "id": 467,
@@ -7194,7 +7417,9 @@
     "price": 1490.0,
     "image": null,
     "inventory_key": "367342004f8bd5b7a8e6aab9700bf0109ca02135021191336c004f3b5bfa5a07",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Вино красное сухое. Италия.",
+    "pairing": "Блюда из запечённого мяса, грибы или полутвёрдые сыры."
   },
   {
     "id": 700,
@@ -7375,9 +7600,14 @@
     "id": 921,
     "name_en": "",
     "price": 3990.0,
-    "image": null,
+    "image": "DEC-20261205-921.webp",
     "inventory_key": "64f8c34a3857ba24e0bcdad1bc833f9879b4469b42c28c000d588c7f3ba4293d",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "characteristic_sources": [
+      "https://greatwine.dk/products/valpolicella-ripasso-classico-superiore-2018-doc-la-casetta-domini-veneti"
+    ],
+    "description": "Вино красное полусухое. Италия.",
+    "pairing": "Блюда из запечённого мяса, грибы или полутвёрдые сыры."
   },
   {
     "id": 473,
@@ -7437,7 +7667,9 @@
     "price": 1140.0,
     "image": null,
     "inventory_key": "d46303bbe0f4a6ca87c723d095243e0b08ed0c320cfb23dd7bd12b6db0d7f1a4",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Вино красное сухое. ЮАР.",
+    "pairing": "Блюда из запечённого мяса, грибы или полутвёрдые сыры."
   },
   {
     "id": 474,
@@ -7776,7 +8008,9 @@
     "price": 1100.0,
     "image": null,
     "inventory_key": "375698d872afaff1200a14cd595d82cf5096d13ebe012c8de6cb93f8a90e8a8c",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Вино розовое сухое. Италия.",
+    "pairing": "Лёгкие салаты, креветки и свежие сыры."
   },
   {
     "id": 391,
@@ -8059,7 +8293,9 @@
     "price": 390.0,
     "image": null,
     "inventory_key": "7c773c367b5abe19a2f27a0261014fd8731b0a357a19b6a0dae0122e39b86428",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Мясная закуска для нарезки.",
+    "pairing": "На мясную тарелку с оливками, хлебом и полутвёрдым сыром."
   },
   {
     "id": 509,
@@ -8176,12 +8412,17 @@
     "color": "",
     "style": "",
     "price": 4490.0,
-    "image": null,
+    "image": "DEC-20261205-370.webp",
     "kind": "Текила",
     "volume": "0,7 л",
     "country": "Мексика",
     "inventory_key": "938346cfd5d71a972bde172fcab6930a7272576a164e38ecc3bb50b3aadad073",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "characteristic_sources": [
+      "https://www.conalco.de/herencia-de-plata-tequila-reposado-0-7l-38-vol"
+    ],
+    "description": "Текила · Мексика.",
+    "pairing": "Подать чистой или в коктейле «Палома»."
   },
   {
     "name_ru": "Колбаски Мини Фуэт с трюфелем 60г Amgustia",
@@ -8192,9 +8433,14 @@
     "id": 925,
     "name_en": "",
     "price": 210.0,
-    "image": null,
+    "image": "DEC-20261205-925.webp",
     "inventory_key": "d8966a69a84374d1a6dc5197ce1cb509daf657ce0a6da42dd2b6b4801ebf29a9",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "characteristic_sources": [
+      "https://chesom.net/syry_i_gastronomiya_dlya_gurmanov/gastronomiya_i_delikatesy/olivki_myasnye_delikatesy_i_bakaleya/mini-fuet-truffle/"
+    ],
+    "description": "Мясная закуска для нарезки.",
+    "pairing": "На мясную тарелку с оливками, хлебом и полутвёрдым сыром."
   },
   {
     "id": 520,
@@ -8245,7 +8491,9 @@
     "price": 280.0,
     "image": null,
     "inventory_key": "53e8f1f40ef3349c54c68b587892c2f4bb4293822b12b859b008606de4944b89",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Мясная закуска для нарезки.",
+    "pairing": "На мясную тарелку с оливками, хлебом и полутвёрдым сыром."
   },
   {
     "id": 522,
@@ -8310,7 +8558,9 @@
     "price": 340.0,
     "image": null,
     "inventory_key": "1fb814faf127baaafcc014088426146cab2f09762e26d74d5b00dbeb73f0b6da",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Мясная закуска для нарезки.",
+    "pairing": "На мясную тарелку с оливками, хлебом и полутвёрдым сыром."
   },
   {
     "id": 495,
@@ -8359,9 +8609,14 @@
     "id": 928,
     "name_en": "",
     "price": 290.0,
-    "image": null,
+    "image": "DEC-20261205-928.webp",
     "inventory_key": "1c569a86ff4d146e1d0a6b5855ed8bd4eb3ece9e6e5c5daff70d164e32482d43",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "characteristic_sources": [
+      "https://lavkadeli.ru/magazin/product/2759656900"
+    ],
+    "description": "Намазка для тостов и закусок.",
+    "pairing": "На поджаренный хлеб или крекеры. Можно добавить корнишоны."
   },
   {
     "id": 658,
@@ -8383,17 +8638,25 @@
   {
     "id": 171,
     "name_ru": "Коль ди Сассо",
-    "name_en": "",
+    "name_en": "Banfi Col di Sasso",
     "type": "wine",
     "color": "красное",
     "style": "сухое",
     "price": 1960.0,
-    "image": null,
+    "image": "DEC-20261205-171.webp",
     "kind": "Вино",
     "volume": "0,75 л",
     "country": "Италия",
     "inventory_key": "268bbc8ad9ea5e4df6ded34430120b1083918456563d8c39ba7da2d00400fe3e",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "grape": "Каберне совиньон, Санджовезе",
+    "region": "Тоскана",
+    "pairing": "Паста с мясным соусом, пицца с салями или выдержанные сыры.",
+    "characteristic_sources": [
+      "https://www.banfi.it/wp-content/uploads/2024/11/col_di_sasso_2023_ENG.pdf",
+      "https://moivinoteki.ru/item/banfi-col-di-sasso.htm"
+    ],
+    "description": "Вино красное сухое. Италия · Тоскана."
   },
   {
     "id": 525,
@@ -8881,11 +9144,15 @@
     "volume": "0,75 л",
     "country": "Испания",
     "id": 929,
-    "name_en": "",
+    "name_en": "Cuatro Pasos Mencía",
     "price": 2490.0,
     "image": null,
     "inventory_key": "36f2fe4c936f45bb5fc8c2394925c5b784cb9ef04d5f128d89b35e02a48ce40e",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "region": "Бьерсо",
+    "grape": "Менсия",
+    "pairing": "Жареная свинина, чоризо или печёные овощи.",
+    "description": "Вино красное сухое. Испания · Бьерсо."
   },
   {
     "id": 744,
@@ -9386,7 +9653,9 @@
     "price": 490.0,
     "image": null,
     "inventory_key": "38c674206dabeb0f0541352e58abd46fa3de19617ff91a8e50b0ea8ce1c4ec1f",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Овощная закуска.",
+    "pairing": "К антипасти или на поджаренный хлеб."
   },
   {
     "id": 733,
@@ -9439,7 +9708,9 @@
     "price": 2790.0,
     "image": null,
     "inventory_key": "28bf6381ebc0353d687129ad3feca2a3dacf102e398add27b633b4b4ee81fa16",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Игристое вино белое брют. Италия.",
+    "pairing": "Подавать охлаждённым к антипасти, лёгким закускам или молодым сырам."
   },
   {
     "id": 765,
@@ -9711,9 +9982,14 @@
     "id": 931,
     "name_en": "",
     "price": 1790.0,
-    "image": null,
+    "image": "DEC-20261205-931.webp",
     "inventory_key": "712dafc8ace45b9ff7dac36d7f3147a7b8911b1dad8040bcd855cb9df4fd713f",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "characteristic_sources": [
+      "https://moivinoteki.ru/item/ayama-merlot.htm"
+    ],
+    "description": "Вино красное сухое. ЮАР.",
+    "pairing": "Блюда из запечённого мяса, грибы или полутвёрдые сыры."
   },
   {
     "id": 789,
@@ -9781,7 +10057,9 @@
     "price": 1290.0,
     "image": null,
     "inventory_key": "20c990bd5011eca171920e35611d65c1b5370759c59c3d47e3ea5d498b7a51a3",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Игристое вино белое брют. Россия.",
+    "pairing": "Подавать охлаждённым к антипасти, лёгким закускам или молодым сырам."
   },
   {
     "id": 644,
@@ -9952,9 +10230,14 @@
     "id": 932,
     "name_en": "",
     "price": 340.0,
-    "image": null,
+    "image": "DEC-20261205-932.webp",
     "inventory_key": "b63cb3953d302718c05722c7c2a841c63868b59b920687cbb018dd52c4da9e3c",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Итальянские крекеры Laurieri Scrocchi с трюфелем, 175 г.",
+    "pairing": "К пармезану, мягким сырам и грибным паштетам.",
+    "characteristic_sources": [
+      "https://www.prismamarket.ee/en/toode/laurieri-scrocchi-kreekerid-truhvliga-175g/8015565030654"
+    ]
   },
   {
     "id": 807,
@@ -10004,7 +10287,9 @@
     "price": 290.0,
     "image": null,
     "inventory_key": "c13267d5bc66c1b7bca77fd57c4068e94f5acd1a6f822658dbe0b7d3d4a7d1ef",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Хрустящая закуска.",
+    "pairing": "К сырам, дипам и паштетам."
   },
   {
     "id": 845,
@@ -10227,7 +10512,9 @@
     "price": 1160.0,
     "image": null,
     "inventory_key": "1ec28e0c52b5189aba1cdae0aa7beb57c4bbfc31cb47b1167f8b8ab07f61a817",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Игристое вино красное брют. Россия.",
+    "pairing": "Подавать охлаждённым к антипасти, лёгким закускам или молодым сырам."
   },
   {
     "id": 817,
@@ -10346,11 +10633,14 @@
     "volume": "0,33 л",
     "country": "Чехия",
     "id": 934,
-    "name_en": "",
+    "name_en": "Blue Moon Belgian White",
     "price": 360.0,
     "image": null,
     "inventory_key": "37a7003ec41f9e88a0c55eb4064e629fd58ffd8abed1b624af61cd35ac0f0508",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "beer_style": "Пшеничное пиво в бельгийском стиле",
+    "pairing": "Курица на гриле, рыба или салат с цитрусовой заправкой.",
+    "description": "Пшеничное пиво в бельгийском стиле."
   },
   {
     "name_ru": "Брускетта из зеленых оливокс вяленым томатом ст/б 150г, OLIVATECA",
@@ -10363,7 +10653,9 @@
     "price": 440.0,
     "image": null,
     "inventory_key": "d2b7b6b4d7783fe59c435eaae92dc7bdbe9c85b5c35163d6f330da9e9bd3865e",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Овощная намазка для тостов.",
+    "pairing": "К антипасти или на поджаренный хлеб."
   },
   {
     "id": 868,
@@ -10600,7 +10892,9 @@
     "price": 1690.0,
     "image": null,
     "inventory_key": "d3197e56943c9734c22a02d6725aa9331198d0ff8c575e790cb680224c061969",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Вино белое сухое. Новая Зеландия.",
+    "pairing": "Белая рыба, морепродукты или овощное ризотто."
   },
   {
     "id": 834,
@@ -10631,9 +10925,14 @@
     "id": 937,
     "name_en": "",
     "price": 990.0,
-    "image": null,
+    "image": "DEC-20261205-937.webp",
     "inventory_key": "ac3a4b51dacc2ab3455a6a7ad083915945afb812fe39befc188107d9498a35d2",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "characteristic_sources": [
+      "https://fortwine.ru/product/vino-alta-vista-cabernet-sauvignon-estate-premium-2022-0-375/"
+    ],
+    "description": "Вино красное сухое. Аргентина.",
+    "pairing": "Блюда из запечённого мяса, грибы или полутвёрдые сыры."
   },
   {
     "name_ru": "Альта Виста Мальбек Премиум",
@@ -10648,7 +10947,9 @@
     "price": 2390.0,
     "image": null,
     "inventory_key": "be85da0e2220c9060a6fa5022c17b154db95fa54e9b5096190a0559dc3eec1f7",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Вино красное сухое. Аргентина.",
+    "pairing": "Блюда из запечённого мяса, грибы или полутвёрдые сыры."
   },
   {
     "id": 659,
@@ -10751,7 +11052,9 @@
     "price": 1640.0,
     "image": null,
     "inventory_key": "ed93e26a10b32aee5de138b74ea5a5857092fdfae6fe6e48435e269d058cc7a8",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Ликёр · Россия.",
+    "pairing": "Подать после еды или использовать в коктейле."
   },
   {
     "name_ru": "Сыр с голубой плесенью 100г Егорлык",
@@ -10762,9 +11065,14 @@
     "id": 940,
     "name_en": "",
     "price": 360.0,
-    "image": null,
+    "image": "DEC-20261205-940.webp",
     "inventory_key": "716e0b08472d4a229402386fc3a626ce44138d193c4f9f25ea7ad4ed77a5b5a0",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "characteristic_sources": [
+      "https://egorlikmoloko.ru/tproduct/319005847-674593894881-sir-s-goluboi-plesenyu"
+    ],
+    "description": "Сыр с голубой плесенью.",
+    "pairing": "На сырную тарелку или к крекерам и орехам."
   },
   {
     "id": 843,
@@ -10879,11 +11187,20 @@
     "volume": "0,05 л",
     "country": "Ирландия",
     "id": 941,
-    "name_en": "",
+    "name_en": "Jameson Original",
     "price": 580.0,
-    "image": null,
+    "image": "DEC-20261205-941.webp",
     "inventory_key": "3bb657fff9259271afe174d69fd844e4f070c1ff3dce28eec7c0192391b2b367",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "raw_material": "Ирландский купаж солодового и зернового виски тройной дистилляции.",
+    "aroma": "Лёгкие цветочные ноты, сладкие специи и древесина.",
+    "taste": "Мягкий, с орехом, ванилью, пряностями и оттенком сладкого хереса.",
+    "pairing": "Подать чистым, со льдом или в хайболе с имбирным элем.",
+    "characteristic_sources": [
+      "https://www.jamesonwhiskey.com/en/our-whiskey/jameson-irish-whiskey/",
+      "https://vinovino.am/en/product/jameson-005"
+    ],
+    "description": "Виски · Ирландия."
   },
   {
     "name_ru": "Брускетта из вяленых томатов с оливками, ст/б 195г, OLIVATECA",
@@ -10896,7 +11213,9 @@
     "price": 310.0,
     "image": null,
     "inventory_key": "3bb7235a9fbd72613f4c73e47b9fa6d1ce502fda55a8bff563703c52c65d5e33",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Овощная намазка для тостов.",
+    "pairing": "К антипасти или на поджаренный хлеб."
   },
   {
     "name_ru": "Оливки Манзанийя без косточки в рассоле, ст/б 340/160 г, Aceitunas Guerola",
@@ -10909,7 +11228,9 @@
     "price": 390.0,
     "image": null,
     "inventory_key": "e7eb6c3d58ebf7c80a090d99ac73a38942eb2f88dc995cd990f6f9128892473b",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Овощная закуска.",
+    "pairing": "К антипасти или на поджаренный хлеб."
   },
   {
     "name_ru": "Оливки зеленые без косточки со вкусом анчоуса, ст/б 340/170 г, Aceitunas Guerola",
@@ -10922,7 +11243,9 @@
     "price": 410.0,
     "image": null,
     "inventory_key": "ab3be94e0a3f1f9d1170dbd47a0b50e9e06ab31b5e87354e2180d3dd8c98bb09",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Овощная закуска.",
+    "pairing": "К антипасти или на поджаренный хлеб."
   },
   {
     "id": 855,
@@ -11223,9 +11546,14 @@
     "id": 945,
     "name_en": "",
     "price": 990.0,
-    "image": null,
+    "image": "DEC-20261205-945.webp",
     "inventory_key": "022e56f8ccdcef34d24f734890133b72d45e43c8d63490f7bd8ecb23188947b4",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "characteristic_sources": [
+      "https://moivinoteki.ru/item/stormhoek-pinotage-malbec.htm"
+    ],
+    "description": "Вино красное сухое. ЮАР.",
+    "pairing": "Блюда из запечённого мяса, грибы или полутвёрдые сыры."
   },
   {
     "id": 732,
@@ -11362,7 +11690,9 @@
     "price": 210.0,
     "image": null,
     "inventory_key": "270af1c29350bbc3efe1bdda32159c501465e4d1e5dfc6a9f24a2eb0709aed60",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Безалкогольный напиток в упаковке 0,33 л.",
+    "pairing": "Подавать охлаждённым. Подойдёт к лёгким закускам или для безалкогольного коктейля."
   },
   {
     "name_ru": "Тоник Зе Гарденист",
@@ -11377,7 +11707,9 @@
     "price": 199.0,
     "image": null,
     "inventory_key": "68782adf7320646864f904583a74315f11cc30dd5ba9e9fde5ebc4d58abde3c9",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Безалкогольный напиток в упаковке 0,2 л.",
+    "pairing": "Подавать охлаждённым. Подойдёт к лёгким закускам или для безалкогольного коктейля."
   },
   {
     "name_ru": "Тоник Зе Гарденист Березовый",
@@ -11388,11 +11720,16 @@
     "volume": "0,2 л",
     "country": "Россия",
     "id": 948,
-    "name_en": "",
+    "name_en": "The Gardenist Birch Tree Tonic Water",
     "price": 199.0,
-    "image": null,
+    "image": "DEC-20261205-948.webp",
     "inventory_key": "4b57a8709194a98e7698be87f3a56fdca5c81df0cf86c61bb92a3f4683e9ffc2",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Тоник с берёзовым соком.",
+    "pairing": "Подать охлаждённым со льдом или добавить в безалкогольный хайбол.",
+    "characteristic_sources": [
+      "https://thegardenist.ru/tonics/birch-tree-tonic-water"
+    ]
   },
   {
     "name_ru": "ЛЕ КРЕМАН ДЕ л’Онкл ХАНСИ",
@@ -11405,9 +11742,14 @@
     "id": 949,
     "name_en": "",
     "price": 3140.0,
-    "image": null,
+    "image": "DEC-20261205-949.webp",
     "inventory_key": "d4d95618bb523a3433c6e82b7bb9ece93f225da36c0f3c37b8b14e30ec183efd",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "characteristic_sources": [
+      "https://www.alco.moscow/sparkling-wine/france/Arthur-Metz/arthur-metz-le-cremant-de-l-oncle-hansi"
+    ],
+    "description": "Игристое вино белое брют. Франция.",
+    "pairing": "Подавать охлаждённым к антипасти, лёгким закускам или молодым сырам."
   },
   {
     "name_ru": "Нипоццано Ризерва Кьянти Руфина",
@@ -11422,7 +11764,9 @@
     "price": 1490.0,
     "image": null,
     "inventory_key": "77f401492d03253e0f503ae4790a27f1760df4a053d209b96e771a4887f23860",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Вино красное сухое. Италия.",
+    "pairing": "Блюда из запечённого мяса, грибы или полутвёрдые сыры."
   },
   {
     "name_ru": "Ханс Байер Пино Нуар",
@@ -11435,9 +11779,14 @@
     "id": 951,
     "name_en": "",
     "price": 1290.0,
-    "image": null,
+    "image": "DEC-20261205-951.webp",
     "inventory_key": "766ce31d085ae3d797bd9691eb97da0de0619354e2b15ba715b517bcd8407a07",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "characteristic_sources": [
+      "https://moivinoteki.ru/item/hans-baer-pinot-noir-alcohol-free.htm"
+    ],
+    "description": "Безалкогольное вино в упаковке 0,75 л.",
+    "pairing": "Подавать охлаждённым. Подойдёт к лёгким закускам или для безалкогольного коктейля."
   },
   {
     "name_ru": "Антонутти Рибола Джалла",
@@ -11450,9 +11799,14 @@
     "id": 952,
     "name_en": "",
     "price": 1190.0,
-    "image": null,
+    "image": "DEC-20261205-952.webp",
     "inventory_key": "b4e523639492d36e2fba44bc83c40ca2e47a60f27d89226b8ad758b687478fd4",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "characteristic_sources": [
+      "https://fortwine.ru/product/vino-antonutti-ribolla-gialla-2023-0-375/"
+    ],
+    "description": "Вино белое сухое. Италия.",
+    "pairing": "Белая рыба, морепродукты или овощное ризотто."
   },
   {
     "name_ru": "Стамп Джамп Шираз",
@@ -11467,7 +11821,9 @@
     "price": 1890.0,
     "image": null,
     "inventory_key": "39eb0abb415bf3eaa2b29659312b9095d2827c958a08c1254766b672e9526ddb",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Вино красное сухое. Австралия.",
+    "pairing": "Блюда из запечённого мяса, грибы или полутвёрдые сыры."
   },
   {
     "name_ru": "Колбаски Мини Салями Милано 60г Amgustia",
@@ -11480,7 +11836,9 @@
     "price": 180.0,
     "image": null,
     "inventory_key": "c9a32ad0e6e05e7a881e08d9287a8ad1c47f93b56489ec047c392a3927217d91",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Мясная закуска для нарезки.",
+    "pairing": "На мясную тарелку с оливками, хлебом и полутвёрдым сыром."
   },
   {
     "name_ru": "Перец Черри со сливочным сыром и пармезаном Antipasti 250 гр, AMYGA",
@@ -11493,7 +11851,9 @@
     "price": 560.0,
     "image": null,
     "inventory_key": "36d65bdaeb0b3f11def896cdf4f6e6e41fc3d8a9fe7e21f5e7d15b31caea4845",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Выдержанный твёрдый сыр.",
+    "pairing": "К антипасти или на поджаренный хлеб."
   },
   {
     "name_ru": "Брускетта из вяленых томатов с кешью ст/б 150г, OLIVATECA",
@@ -11504,9 +11864,14 @@
     "id": 956,
     "name_en": "",
     "price": 560.0,
-    "image": null,
+    "image": "DEC-20261205-956.webp",
     "inventory_key": "6180d6c0bb107e69b0374aba28bc6ac846a6fba905d49ce83f0dd3f8dad73a67",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "characteristic_sources": [
+      "https://mechtagurmana.com/catalog/bakaleya/brusketta-iz-vyalenyh-tomatov-s-keshyu-tr-8236/"
+    ],
+    "description": "Овощная намазка для тостов.",
+    "pairing": "К антипасти или на поджаренный хлеб."
   },
   {
     "name_ru": "Твисты с сыром 100г, Roland",
@@ -11517,9 +11882,14 @@
     "id": 957,
     "name_en": "",
     "price": 310.0,
-    "image": null,
+    "image": "DEC-20261205-957.webp",
     "inventory_key": "194c28de0e604d7f672cf6a0b94d90727e698b118163afc7cbdabc9835fbe5b8",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "characteristic_sources": [
+      "https://www.emag.ro/spirale-twist-cu-branza-elvetiana-roland-100g-7610058207264/pd/DZ9KMYMBM/"
+    ],
+    "description": "Хрустящая закуска.",
+    "pairing": "К сырам, дипам и паштетам."
   },
   {
     "name_ru": "Оазис самбука",
@@ -11532,9 +11902,14 @@
     "id": 958,
     "name_en": "",
     "price": 990.0,
-    "image": null,
+    "image": "DEC-20261205-958.webp",
     "inventory_key": "47f0f0214366c4848b331b274a48f41e29775eec7ec13cac5e32700458ca3840",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "characteristic_sources": [
+      "https://decanter.ru/product/oasis-sambuca-id277540"
+    ],
+    "description": "Ликёр · Россия.",
+    "pairing": "Подать после еды или использовать в коктейле."
   },
   {
     "name_ru": "Каперсы Capaca 150г. Испания",
@@ -11548,7 +11923,9 @@
     "price": 370.0,
     "image": null,
     "inventory_key": "aaadf3f06361bc016552654cd84c3b5c22f6794db132716bde1327d3647baa3f",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Овощная закуска.",
+    "pairing": "К антипасти или на поджаренный хлеб."
   },
   {
     "name_ru": "Оливки черные с косточкой Negra de Aragon 0,388. Испания",
@@ -11562,22 +11939,29 @@
     "price": 490.0,
     "image": null,
     "inventory_key": "2dad0c0aa14a9fb2e7978cf954ce4da4e37284eb439add189efa496389454edf",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Овощная закуска.",
+    "pairing": "К антипасти или на поджаренный хлеб."
   },
   {
     "name_ru": "Ка дель Чино Экстра Драй",
     "type": "sparkling",
     "kind": "Игристое вино",
     "color": "белое",
-    "style": "",
+    "style": "экстра драй",
     "volume": "0,75 л",
     "country": "Италия",
     "id": 961,
-    "name_en": "",
+    "name_en": "Ca del Cino Extra Dry",
     "price": 1340.0,
-    "image": null,
+    "image": "DEC-20261205-961.webp",
     "inventory_key": "480c5352f8755912f6dc46197f190c1a0494868ee5389a913fd5963dd1074f8b",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "pairing": "Подать охлаждённым к антипасти, креветкам или молодому сыру.",
+    "characteristic_sources": [
+      "https://vinicom.ru/champagnes-and-sparkling/italy/valdo/ca-del-cino-extra-dry/"
+    ],
+    "description": "Игристое вино белое экстра драй. Италия."
   },
   {
     "name_ru": "Шабли Домэн Дени Рас",
@@ -11592,7 +11976,9 @@
     "price": 4440.0,
     "image": null,
     "inventory_key": "35242ce88561ce16b27dbda64c78e7fe924f68ecb4e4d8bd57a9de518595a1f5",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Вино белое сухое. Франция.",
+    "pairing": "Белая рыба, морепродукты или овощное ризотто."
   },
   {
     "name_ru": "Пикколе Эледжае Полициано",
@@ -11607,7 +11993,9 @@
     "price": 2440.0,
     "image": null,
     "inventory_key": "cf81716d3253a842fccbc721029abac022d795f95f6f8580751e9845025f0d15",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "description": "Вино красное сухое. Италия.",
+    "pairing": "Блюда из запечённого мяса, грибы или полутвёрдые сыры."
   },
   {
     "id": 191,
@@ -11617,11 +12005,16 @@
     "color": "",
     "style": "",
     "price": 112.0,
-    "image": null,
+    "image": "DEC-20261205-191.webp",
     "kind": "Сок",
     "volume": "0,2 л",
     "inventory_key": "0bd3572bd7926e93ab7bc478055dadf9ab5d69f096402c47b2364e1cbec85923",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "characteristic_sources": [
+      "https://www.waterbaikal.ru/il_primo/sok-il-primo-pineapple-steklo-0-2-litra"
+    ],
+    "description": "Сок в упаковке 0,2 л.",
+    "pairing": "Подавать охлаждённым. Подойдёт к лёгким закускам или для безалкогольного коктейля."
   },
   {
     "name_ru": "Эйч Барселона",
@@ -11634,9 +12027,14 @@
     "id": 964,
     "name_en": "",
     "price": 2090.0,
-    "image": null,
+    "image": "DEC-20261205-964.webp",
     "inventory_key": "66081448874ae188fe66491ffd07a199247a23ae4a92c9a5e9576417c31ff379",
-    "stock_date": "2026-12-05"
+    "stock_date": "2026-12-05",
+    "characteristic_sources": [
+      "https://decanter.ru/product/h-barcelona-id258757"
+    ],
+    "description": "Безалкогольное игристое в упаковке 0,75 л.",
+    "pairing": "Подавать охлаждённым. Подойдёт к лёгким закускам или для безалкогольного коктейля."
   },
   {
     "id": 814,

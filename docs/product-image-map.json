@@ -632,7 +632,58 @@
     "824": "Ararat-5-Stars-005.webp",
     "844": "Amyga-Cream-Cheese-Tomato-Pesto-120g.webp",
     "872": "Free-Run-Asolo-Prosecco-Superiore-Extra-Brut-075.webp",
-    "873": "Valdo-Marca-Oro-Valdobbiadene-Prosecco-Superiore-Brut-075.webp"
+    "873": "Valdo-Marca-Oro-Valdobbiadene-Prosecco-Superiore-Brut-075.webp",
+    "82": "DEC-20261205-82.webp",
+    "880": "DEC-20261205-880.webp",
+    "884": "DEC-20261205-884.webp",
+    "885": "DEC-20261205-885.webp",
+    "886": "DEC-20261205-886.webp",
+    "889": "DEC-20261205-889.webp",
+    "890": "DEC-20261205-890.webp",
+    "892": "DEC-20261205-892.webp",
+    "132": "Вино белое сухое. Рауль Клерже Бургонь Шардоне. 0,75л. Франция,Бургундия.jpg",
+    "893": "DEC-20261205-893.webp",
+    "894": "DEC-20261205-894.webp",
+    "897": "DEC-20261205-897.webp",
+    "900": "DEC-20261205-900.webp",
+    "901": "DEC-20261205-901.webp",
+    "904": "DEC-20261205-904.webp",
+    "249": "DEC-20261205-249.webp",
+    "905": "DEC-20261205-905.webp",
+    "906": "DEC-20261205-906.webp",
+    "426": "DEC-20261205-426.webp",
+    "307": "DEC-20261205-307.webp",
+    "120": "DEC-20261205-120.webp",
+    "427": "DEC-20261205-427.webp",
+    "692": "DEC-20261205-692.webp",
+    "909": "Вино красное сухое. Рауль Клерже БУРГОНЬ ПИНО НУАР. 0,75л. Франция, Бургундия.jpg",
+    "910": "DEC-20261205-910.webp",
+    "911": "DEC-20261205-911.webp",
+    "914": "DEC-20261205-914.webp",
+    "915": "DEC-20261205-915.webp",
+    "918": "DEC-20261205-918.webp",
+    "919": "DEC-20261205-919.webp",
+    "921": "DEC-20261205-921.webp",
+    "370": "DEC-20261205-370.webp",
+    "925": "DEC-20261205-925.webp",
+    "928": "DEC-20261205-928.webp",
+    "171": "DEC-20261205-171.webp",
+    "931": "DEC-20261205-931.webp",
+    "932": "DEC-20261205-932.webp",
+    "937": "DEC-20261205-937.webp",
+    "940": "DEC-20261205-940.webp",
+    "941": "DEC-20261205-941.webp",
+    "945": "DEC-20261205-945.webp",
+    "948": "DEC-20261205-948.webp",
+    "949": "DEC-20261205-949.webp",
+    "951": "DEC-20261205-951.webp",
+    "952": "DEC-20261205-952.webp",
+    "956": "DEC-20261205-956.webp",
+    "957": "DEC-20261205-957.webp",
+    "958": "DEC-20261205-958.webp",
+    "961": "DEC-20261205-961.webp",
+    "191": "DEC-20261205-191.webp",
+    "964": "DEC-20261205-964.webp"
   },
   "web_sources": [
     {
@@ -5259,6 +5310,398 @@
       "identity": "Терре ди Марка Просекко; 0,75 л",
       "review_note": "CorvezzoTerrediMarcaMillesimatoProseccoBrut0,75л: отдельная карточкаMineralistaBrut. Фото TerrediMarcaBioDOCMillesimato; противоречащей надписиExtraDry нет. Существование линейкиBrut дополнительно подтверждено первичным каталогомCorvezzoProWein2026.",
       "retrieved_on": "2026-11-15"
+    },
+    {
+      "id": 82,
+      "file": "DEC-20261205-82.webp",
+      "source_url": "https://www.vino-cape.ru/catalog/wine/white-wine/wine_gavi_del_comune_di_gavi_carlo",
+      "image_url": "https://www.vino-cape.ru/media/images/products/wine_gavi_del_comune_di_gavi_carlo_NYQ9TFZ.webp",
+      "identity": "Гави дель Комуне ди Гави Карло",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 880,
+      "file": "DEC-20261205-880.webp",
+      "source_url": "https://www.delikateska.ru/product/15796",
+      "image_url": "https://storage.delikateska.ru/cache/d/a/b2709bf5-1a3d-4187-9fcb-be4757993c3c.jpg/w400h400qq.jpg",
+      "identity": "Утиная грудка Magret 75 гр",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 884,
+      "file": "DEC-20261205-884.webp",
+      "source_url": "https://mechtagurmana.com/catalog/soft/krem-syr-slivochnyj-pashtet-domashnyaya-ptica/",
+      "image_url": "https://mechtagurmana.com/upload/iblock/88d/hqelt97uz65mshbix84thiox25mvywap.png",
+      "identity": "Сыр сливочный паштет домашняя птица 100г AMGUSTIA",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 885,
+      "file": "DEC-20261205-885.webp",
+      "source_url": "https://decanter.ru/product/humming-tree-white-semi-sweet-2025-id276321",
+      "image_url": "https://static.decanter.ru/upload/images/470046/470046-vino-humming-tree-white-semi-sweet-2025-0-75-l-f.jpg",
+      "identity": "Хамминг Три",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 886,
+      "file": "DEC-20261205-886.webp",
+      "source_url": "https://decanter.ru/product/humming-tree-red-semi-sweet-2026-id276322",
+      "image_url": "https://static.decanter.ru/upload/images/470048/470048-vino-humming-tree-red-semi-sweet-2026-0-75-l-f.jpg",
+      "identity": "Хамминг Три",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 889,
+      "file": "DEC-20261205-889.webp",
+      "source_url": "https://www.diawine.com.br/vinho-alta-vista-estate-premium-malbec-tinto-375ml-4686-1",
+      "image_url": "https://diawine.agilecdn.com.br/4686_1.jpg?v=82-1284595866",
+      "identity": "Альта Виста Мальбек Премиум",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 890,
+      "file": "DEC-20261205-890.webp",
+      "source_url": "https://decanter.ru/product/dezzani-bricco-gaiano-moscato-d-asti-id252753",
+      "image_url": "https://static.decanter.ru/upload/images/419754/419754-igristoe-vino-dezzani-bricco-gaiano-moscato-d-asti-0-75-l-f.jpg",
+      "identity": "БРИККО ДЖИАНО Москато д’Асти",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 892,
+      "file": "DEC-20261205-892.webp",
+      "source_url": "https://krymwine.ru/catalog/igristye-vina/vino_igristoe_estellar_rozovoe_bryut.html",
+      "image_url": "https://krymwine.ru/upload/iblock/cb8/n6vwlucik7ibjhwfvz9vxn2rl2pejg6c.jpg",
+      "identity": "Естеллар",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 893,
+      "file": "DEC-20261205-893.webp",
+      "source_url": "https://pivovoz.ru/arhiv/sapporo-premium-svetloe-033-l-h-24-47.html",
+      "image_url": "https://pivovoz.ru/image/cache/catalog/importbeer/sapporoprem.033-350x350.jpg",
+      "identity": "Саппоро Премиум",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 894,
+      "file": "DEC-20261205-894.webp",
+      "source_url": "https://decanter.ru/product/raoul-clerget-beaujolais-villages-2024-id275801",
+      "image_url": "https://static.decanter.ru/upload/images/469477/469477-vino-raoul-clerget-beaujolais-villages-2024-0-75-l-f.jpg",
+      "identity": "Рауль Клерже БОЖОЛЕ ВИЛЛЯЖ",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 897,
+      "file": "DEC-20261205-897.webp",
+      "source_url": "https://apeti.ru/product/pate_iz_utinogo_myasa_paterria_90g.html",
+      "image_url": "https://apeti.ru/upload/iblock/bd4/lu8dn257a6my1n6uw906xi9h2vkx7i8c/pate_iz_utinogo_myasa_paterria_90g.jpeg",
+      "identity": "Пате из утиного мяса 90 гр",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 900,
+      "file": "DEC-20261205-900.webp",
+      "source_url": "https://thegardenist.ru/tonics/grapefruit-tonic-water",
+      "image_url": "https://static.tildacdn.com/tild6335-6337-4964-a530-663164613766/grapefruit_tonic_wat.png",
+      "identity": "Тоник Зе Гарденист Грейпфрут",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 901,
+      "file": "DEC-20261205-901.webp",
+      "source_url": "https://vitrinavin.ru/product/Castellani-Maturo-Primitivo-Puglia-IGT-2022/",
+      "image_url": "https://vitrinavin.cdn.webasyst.cloud/wa-data/public/shop/products/27/18/221827/images/174718/174718.750x0.webp",
+      "identity": "Матуро Примитиво",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 904,
+      "file": "DEC-20261205-904.webp",
+      "source_url": "https://rusbeershop.ru/catalog/beer-78130/",
+      "image_url": "https://rusbeershop.ru/upload/iblock/e71/lg0lev3rfwgiw85cfwhd1pmout5g449n/gletcher_tsinik_gletcher_cynic_0_33_l_.jpg",
+      "identity": "Циник",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 249,
+      "file": "DEC-20261205-249.webp",
+      "source_url": "https://moivinoteki.ru/item/les-jamelles-syrah.htm",
+      "image_url": "https://moivinoteki.ru/photos/les-jamelles-syrah.webp",
+      "identity": "Ле Жамель Сира",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 905,
+      "file": "DEC-20261205-905.webp",
+      "source_url": "https://carrefour.ro/produse/spirale-cu-sare-roland-100g-19-14514237",
+      "image_url": "https://cdn-media.carrefour.ro/media/catalog/product/cache/b8d1b6d249a72cf17aaedcba7bc307bc/19/7/6/7610058207271.webp",
+      "identity": "Твисты с солью, 100г, Roland",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 906,
+      "file": "DEC-20261205-906.webp",
+      "source_url": "https://moivinoteki.ru/item/valdo-origine-brut-3.htm",
+      "image_url": "https://moivinoteki.ru/photos/valdo-origine-brut-3.webp",
+      "identity": "Вальдо Ориджине Брют",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 426,
+      "file": "DEC-20261205-426.webp",
+      "source_url": "https://www.waterbaikal.ru/il_primo/sok-il-primo-grapefruit-steklo-0-2-litra",
+      "image_url": "https://www.waterbaikal.ru/image/cache/catalog/soki-napitki/soki/il_primo/il-primo-grapefruit-300x318.jpg",
+      "identity": "Сок IL PRIMO грейпфрутовый, 0,2 л",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 307,
+      "file": "DEC-20261205-307.webp",
+      "source_url": "https://www.waterbaikal.ru/il_primo/sok-il-primo-orange-steklo-0-2-litra",
+      "image_url": "https://www.waterbaikal.ru/image/cache/catalog/soki-napitki/soki/il_primo/il-primo-orange-300x318.jpeg",
+      "identity": "Сок IL PRIMO апельсиновый, 0,2 л",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 120,
+      "file": "DEC-20261205-120.webp",
+      "source_url": "https://www.waterbaikal.ru/il_primo/sok-il-primo-cherry-steklo-0-2-litra",
+      "image_url": "https://www.waterbaikal.ru/image/cache/catalog/soki-napitki/soki/il_primo/il-primo-cherry-300x318.jpeg",
+      "identity": "Нектар IL PRIMO вишнёвый, 0,2 л",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 427,
+      "file": "DEC-20261205-427.webp",
+      "source_url": "https://www.waterbaikal.ru/il_primo/sok-il-primo-tomato-steklo-0-2-litra",
+      "image_url": "https://www.waterbaikal.ru/image/cache/catalog/soki-napitki/soki/il_primo/il-primo-tomato-300x318.jpeg",
+      "identity": "Сок IL PRIMO томатный, 0,2 л",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 692,
+      "file": "DEC-20261205-692.webp",
+      "source_url": "https://catalog.enotop.ru/product/17029/khamon-podkopchenyy-iz-utinoy-grudki-la-medea-0-060-gr/?catalogCategoryId=13&catalogCategoryName=%D0%9F%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D1%8B&catalogCategoryTranslate=produkty",
+      "image_url": "https://s3.outsource.store/enotop/pictures/2718.png?refresh=639077235256930000",
+      "identity": "Хамон выдержаный из утиной грудки La Media 0,060 гр",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 910,
+      "file": "DEC-20261205-910.webp",
+      "source_url": "https://moivinoteki.ru/item/marani-alazani-valley-white.htm",
+      "image_url": "https://moivinoteki.ru/photos/marani-alazani-valley-white.webp",
+      "identity": "Алазанская долина Марани",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 911,
+      "file": "DEC-20261205-911.webp",
+      "source_url": "https://moivinoteki.ru/item/pinwino-rey-carmenere.htm",
+      "image_url": "https://moivinoteki.ru/photos/pinwino-rey-carmenere.webp",
+      "identity": "Пинвино Рей Карменер",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 914,
+      "file": "DEC-20261205-914.webp",
+      "source_url": "https://vintage-vine.ru/product/vino-weingut-ra-pfaffl-austrian-cherry/",
+      "image_url": "https://vintage-vine.ru/wp-content/uploads/2025/11/5337de35-8363-4be5-9bea-2468ea99a2df.png",
+      "identity": "Австрийская Вишня",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 915,
+      "file": "DEC-20261205-915.webp",
+      "source_url": "https://bystronom.ru/catalog/napitki-soki-voda/gazirovannye-napitki/gaz-napitok-lapochka-greypfrut-limon-zh-b-0-33l-208290/",
+      "image_url": "https://bystronom.ru/upload/iblock/e7a/ddf2sm0rds9iygr88a10l0hthzxpgcpk.jpg",
+      "identity": "Лапочка Грейпфрут",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 918,
+      "file": "DEC-20261205-918.webp",
+      "source_url": "https://moivinoteki.ru/item/maybach-spatburgunder-rose-trocken.htm",
+      "image_url": "https://moivinoteki.ru/photos/maybach-spatburgunder-rose-trocken.webp",
+      "identity": "Майбах Шпетбургундер Розе Трокен",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 919,
+      "file": "DEC-20261205-919.webp",
+      "source_url": "https://www.theliquorshop.com.sg/products/jameson-irish-whiskey-75cl",
+      "image_url": "https://www.theliquorshop.com.sg/cdn/shop/products/ezgif.com-webp-to-png_1200x1200.png?v=1583116332",
+      "identity": "Джемесон",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 921,
+      "file": "DEC-20261205-921.webp",
+      "source_url": "https://greatwine.dk/products/valpolicella-ripasso-classico-superiore-2018-doc-la-casetta-domini-veneti",
+      "image_url": "https://greatwine.dk/cdn/shop/files/La_Casetta_Valpolicella_Ripasso_CL_Sup_Domini_Veneti_UAA_1500px.png?v=1700062095&width=480",
+      "identity": "Вальполичелла Классико Супериоре Рипассо ла Казетта",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 370,
+      "file": "DEC-20261205-370.webp",
+      "source_url": "https://www.conalco.de/herencia-de-plata-tequila-reposado-0-7l-38-vol",
+      "image_url": "https://www.conalco.de/media/84/6b/d7/1737393821/Herencia_de_Plata_Tequila_Reposado___0_7L_38__vol.jpg?ts=1737393821",
+      "identity": "Херенсия де Плата Репосадо",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 925,
+      "file": "DEC-20261205-925.webp",
+      "source_url": "https://chesom.net/syry_i_gastronomiya_dlya_gurmanov/gastronomiya_i_delikatesy/olivki_myasnye_delikatesy_i_bakaleya/mini-fuet-truffle/",
+      "image_url": "https://chesom.net/upload/resize_cache/iblock/f9f/2o1puqxopqsechd2rrc01yba9a9zezcp/660_440_1/IMG_6602_1_.jpg",
+      "identity": "Колбаски Мини Фуэт с трюфелем 60г Amgustia",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 928,
+      "file": "DEC-20261205-928.webp",
+      "source_url": "https://lavkadeli.ru/magazin/product/2759656900",
+      "image_url": "https://lavkadeli.ru/d/pate_iz_pecheni_indejki.png",
+      "identity": "Пате из печени индейки конcервы 90г, PATERRIA",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 171,
+      "file": "DEC-20261205-171.webp",
+      "source_url": "https://moivinoteki.ru/item/banfi-col-di-sasso.htm",
+      "image_url": "https://moivinoteki.ru/photos/banfi-col-di-sasso.webp",
+      "identity": "Коль ди Сассо",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 931,
+      "file": "DEC-20261205-931.webp",
+      "source_url": "https://moivinoteki.ru/item/ayama-merlot.htm",
+      "image_url": "https://moivinoteki.ru/photos/ayama-merlot.webp",
+      "identity": "Аяма мерло",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 932,
+      "file": "DEC-20261205-932.webp",
+      "source_url": "https://www.prismamarket.ee/en/toode/laurieri-scrocchi-kreekerid-truhvliga-175g/8015565030654",
+      "image_url": "https://cdn.s-cloud.fi/v1/w720h720%40_q75/assets/dam-id/4PgCN2Gdq0m9eVzfkJWCpX.webp",
+      "identity": "Крекеры Scrocchi с трюфелем 175г. Италия",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 937,
+      "file": "DEC-20261205-937.webp",
+      "source_url": "https://fortwine.ru/product/vino-alta-vista-cabernet-sauvignon-estate-premium-2022-0-375/",
+      "image_url": "https://fortwine.ru/upload/iblock/3bb/32jwdjkjaijty987uimtrav8fr9jsvjq.jpg",
+      "identity": "Альта Виста Каберне Совиньон Премиум",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 940,
+      "file": "DEC-20261205-940.webp",
+      "source_url": "https://egorlikmoloko.ru/tproduct/319005847-674593894881-sir-s-goluboi-plesenyu",
+      "image_url": "https://static.tildacdn.com/stor3636-6664-4637-b563-313366383632/78677491.jpg",
+      "identity": "Сыр с голубой плесенью 100г Егорлык",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 941,
+      "file": "DEC-20261205-941.webp",
+      "source_url": "https://vinovino.am/en/product/jameson-005",
+      "image_url": "https://static.vinovino.am/cache/products/2137/catalog_origin_3457.png",
+      "identity": "Джемесон",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 945,
+      "file": "DEC-20261205-945.webp",
+      "source_url": "https://moivinoteki.ru/item/stormhoek-pinotage-malbec.htm",
+      "image_url": "https://moivinoteki.ru/photos/stormhoek-pinotage-malbec.webp",
+      "identity": "Стормхоук Пинотаж Мальбек",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 948,
+      "file": "DEC-20261205-948.webp",
+      "source_url": "https://thegardenist.ru/tonics/birch-tree-tonic-water",
+      "image_url": "https://static.tildacdn.com/tild3965-6461-4130-b465-333331326365/birch_tree_tonic_wat.png",
+      "identity": "Тоник Зе Гарденист Березовый",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 949,
+      "file": "DEC-20261205-949.webp",
+      "source_url": "https://www.alco.moscow/sparkling-wine/france/Arthur-Metz/arthur-metz-le-cremant-de-l-oncle-hansi",
+      "image_url": "https://www.alco.moscow/photo/igristoe-vino-arthur-metz-le-cremant-de-l-oncle-hansi-beloe-bryut-0-75-butylka-26187.jpg",
+      "identity": "ЛЕ КРЕМАН ДЕ л’Онкл ХАНСИ",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 951,
+      "file": "DEC-20261205-951.webp",
+      "source_url": "https://moivinoteki.ru/item/hans-baer-pinot-noir-alcohol-free.htm",
+      "image_url": "https://moivinoteki.ru/photos/hans-baer-pinot-noir-alcohol-free.webp",
+      "identity": "Ханс Байер Пино Нуар",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 952,
+      "file": "DEC-20261205-952.webp",
+      "source_url": "https://fortwine.ru/product/vino-antonutti-ribolla-gialla-2023-0-375/",
+      "image_url": "https://fortwine.ru/upload/iblock/85c/i3xrr7ipg3b0rtl7vhud2sro2h9mvk7j.jpg",
+      "identity": "Антонутти Рибола Джалла",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 956,
+      "file": "DEC-20261205-956.webp",
+      "source_url": "https://mechtagurmana.com/catalog/bakaleya/brusketta-iz-vyalenyh-tomatov-s-keshyu-tr-8236/",
+      "image_url": "https://mechtagurmana.com/upload/iblock/bf2/c20lx91e80wkebek7js62kfpol2d0fu8.jpg",
+      "identity": "Брускетта из вяленых томатов с кешью ст/б 150г, OLIVATECA",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 957,
+      "file": "DEC-20261205-957.webp",
+      "source_url": "https://www.emag.ro/spirale-twist-cu-branza-elvetiana-roland-100g-7610058207264/pd/DZ9KMYMBM/",
+      "image_url": "https://s13emagst.akamaized.net/products/30515/30514128/images/res_f005995ea41930435bfa4782ecdaf801.jpg",
+      "identity": "Твисты с сыром 100г, Roland",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 958,
+      "file": "DEC-20261205-958.webp",
+      "source_url": "https://decanter.ru/product/oasis-sambuca-id277540",
+      "image_url": "https://static.decanter.ru/upload/images/472730/472730-liker-oasis-sambuca-0-5-l-f.jpg",
+      "identity": "Оазис самбука",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 961,
+      "file": "DEC-20261205-961.webp",
+      "source_url": "https://vinicom.ru/champagnes-and-sparkling/italy/valdo/ca-del-cino-extra-dry/",
+      "image_url": "https://vinicom.ru/wa-data/public/shop/products/07/27/2707/images/1192/1192.750x0.png",
+      "identity": "Ка дель Чино Экстра Драй",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 191,
+      "file": "DEC-20261205-191.webp",
+      "source_url": "https://www.waterbaikal.ru/il_primo/sok-il-primo-pineapple-steklo-0-2-litra",
+      "image_url": "https://www.waterbaikal.ru/image/cache/catalog/soki-napitki/soki/il_primo/il-primo-pineapple-300x318.jpeg",
+      "identity": "Сок IL PRIMO ананасовый, 0,2 л",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 964,
+      "file": "DEC-20261205-964.webp",
+      "source_url": "https://decanter.ru/product/h-barcelona-id258757",
+      "image_url": "https://static.decanter.ru/upload/images/431534/431534-bezalkogol-noe-igristoe-vino-h-barcelona-0-75-l-f.jpg",
+      "identity": "Эйч Барселона",
+      "retrieved_on": "2026-12-07"
     }
   ],
   "owner_sources": [
