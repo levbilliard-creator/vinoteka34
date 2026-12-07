@@ -50,13 +50,15 @@ def extract(path):
 
 def classify(raw):
     s = raw.lower()
+    if s.startswith(('сок', 'нектар')): return 'soft', 'Сок'
+    if s.startswith(('тоник', 'кока кола', 'напиток б/а')): return 'soft', 'Безалкогольный напиток'
     if re.search(r'б/а|безалкоголь', s):
         kind = 'Безалкогольное пиво' if re.search(r'пив[оан]', s) else ('Безалкогольное игристое' if 'игрист' in s else 'Безалкогольное вино')
         return 'soft', kind
     for prefix, category, label in [('чай','tea','Чай'),('бокал','accessories','Бокалы'),('стаканчик','accessories','Стаканчик'),('пакет','accessories','Подарочная упаковка'),('вода','soft','Вода'),('виноградный сок','soft','Сок'),('пиво','beer','Пиво'),('пивной','beer','Пивной напиток'),('сидр','beer','Сидр'),('портвейн','wine','Портвейн'),('херес','wine','Херес'),('вермут','strong','Вермут'),('арманьяк','strong','Арманьяк'),('бренди','strong','Бренди'),('коньяк','strong','Коньяк'),('водка','strong','Водка'),('виски','strong','Виски'),('джин','strong','Джин'),('текила','strong','Текила'),('ром','strong','Ром'),('ликер','strong','Ликёр'),('настойка','strong','Настойка'),('кальвадос','strong','Кальвадос'),('спиртной','strong','Спиртной напиток')]:
         if s.startswith(prefix): return category, label
     if re.search(r'игрист|инрист', s): return 'sparkling', 'Игристое вино'
-    if s.startswith(('вино','российское')): return 'wine', 'Креплёное вино' if 'креплен' in s else 'Вино'
+    if s.startswith(('вино','вин ','российское')): return 'wine', 'Креплёное вино' if 'креплен' in s else 'Вино'
     return 'grocery', 'Гастрономия'
 
 def volume(raw):
@@ -93,6 +95,7 @@ def display(raw, row, review):
     color = next((v for pattern,v in [(r'розов|\bроз[эе]\b','розовое'),(r'красн','красное'),(r'бело|беле\b|белре\b','белое')] if re.search(pattern, low)), '') if category in ('wine','sparkling','soft') else ''
     if row in review.get('omit_color',[]): color = ''
     style = next((v for pattern,v in [('экстра брют','экстра брют'),('брют натюр','брют натюр'),('брют','брют'),('полуслад','полусладкое'),('полусух','полусухое'),('слад','сладкое'),('сух','сухое')] if pattern in low), '') if category in ('wine','sparkling','soft') else ''
+    if row in review.get('omit_style', []): style = ''
     if category == 'beer':
         sugar = next((v for v in ['полусухой','полусладкий','сухой','сладкий'] if v in low), '')
         shade = next((v for v in ['светлое','темное','тёмное'] if v in low), '')
@@ -142,25 +145,39 @@ def main():
     image_map = read_json(ROOT/'docs/product-image-map.json', {}).get('images', {})
     next_id = max(prior)+1
     products, receipt, used = [], [], set()
+    old_ids = {p['id'] for p in old}
+    excluded_rows = set(review.get('excluded_rows', []))
+    duplicate_rows = review.get('duplicate_rows', {})
+    source_by_row = {row['row']:row for row in source}
+    for duplicate, canonical in duplicate_rows.items():
+        duplicate_row, canonical_row = source_by_row[int(duplicate)], source_by_row[canonical]
+        if canonical in excluded_rows or str(canonical) in duplicate_rows or canonical_row['qty_fact'] <= 0 or duplicate_row['price'] != canonical_row['price']:
+            raise ValueError('Invalid duplicate inventory mapping')
     for row in source:
-        if row['qty_fact'] <= 0: continue
+        if row['qty_fact'] <= 0 or row['row'] in excluded_rows or str(row['row']) in duplicate_rows: continue
         fingerprint = key(row['raw_name'])
         pid = by_key.get(fingerprint, review['matches'].get(str(row['row'])))
         if pid is None: pid = next_id; next_id += 1
         if pid in used: raise ValueError('Duplicate reviewed product ID')
         used.add(pid)
         previous = prior.get(pid)
-        image = image_map.get(str(pid))
+        if previous and previous.get('inventory_key') == fingerprint:
+            p = previous.copy()
+        else:
+            p = {**(previous or {}), **display(row['raw_name'], row['row'], review)}
+        image = previous.get('image') if previous else None
+        image = image or image_map.get(str(pid))
         if image and not (ROOT/'assets/wines'/image).is_file(): raise ValueError('Missing reviewed image: ' + image)
-        p = {'id':pid, **display(row['raw_name'], row['row'], review), 'name_en':previous.get('name_en','') if previous else '', 'price':row['price'], 'image':image, 'inventory_key':fingerprint, 'stock_date':args.date}
-        preserve_wine_characteristics(p, previous)
+        p.update(id=pid, name_en=p.get('name_en', ''), price=row['price'], image=image, inventory_key=fingerprint, stock_date=args.date)
+        for field in ('active', 'archived_on', 'archive_reason'):
+            p.pop(field, None)
         products.append(p)
-        receipt.append({'source_row':row['row'], 'id':pid, 'action':'retained' if previous and pid in {x['id'] for x in old} else ('reactivated' if previous else 'added'), 'price':p['price'], 'previous_price':previous['price'] if previous else None})
+        receipt.append({'source_row':row['row'], 'id':pid, 'action':'retained' if previous and pid in old_ids else ('reactivated' if previous else 'added'), 'price':p['price'], 'previous_price':previous['price'] if previous else None})
     archive = [{**p, 'active':False, 'archived_on':p.get('archived_on',args.date)} for pid,p in sorted(prior.items()) if pid not in used]
-    manifest = {'inventory_date':args.date,'source_filename':args.source.name,'source_sha256':source_hash,'source_sheet':review['sheet'],'source_rows':len(source),'active_products':len(products),'excluded_zero_stock':len(source)-len(products),'archive_products':len(archive),'counts_by_type':dict(collections.Counter(p['type'] for p in products)),'added':sum(r['action']=='added' for r in receipt),'retained':sum(r['action']=='retained' for r in receipt),'reactivated':sum(r['action']=='reactivated' for r in receipt),'price_changes':sum(r['previous_price'] is not None and r['price']!=r['previous_price'] for r in receipt),'rows':receipt}
+    manifest = {'inventory_date':args.date,'source_filename':args.source.name,'source_sha256':source_hash,'source_sheet':review['sheet'],'source_rows':len(source),'active_products':len(products),'excluded_zero_stock':sum(row['qty_fact'] == 0 for row in source),'excluded_rows':sorted(excluded_rows),'duplicate_rows':duplicate_rows,'archive_products':len(archive),'counts_by_type':dict(collections.Counter(p['type'] for p in products)),'added':sum(r['action']=='added' for r in receipt),'retained':sum(r['action']=='retained' for r in receipt),'reactivated':sum(r['action']=='reactivated' for r in receipt),'price_changes':sum(r['previous_price'] is not None and r['price']!=r['previous_price'] for r in receipt),'rows':receipt}
     write_json(ROOT/'data/products.json', products)
     write_json(ROOT/'data/products-archive.json', archive)
-    write_json(ROOT/'docs/inventory-2026-10-31-release.json', manifest)
+    write_json(ROOT/f'docs/inventory-{args.date}-release.json', manifest)
     print(json.dumps({k:v for k,v in manifest.items() if k!='rows'},ensure_ascii=False))
 
 if __name__ == '__main__': main()
