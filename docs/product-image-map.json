@@ -692,7 +692,39 @@
     "929": "DEC-20261205-929.webp",
     "934": "DEC-20261205-934.webp",
     "962": "DEC-20261205-962.webp",
-    "963": "DEC-20261205-963.webp"
+    "963": "DEC-20261205-963.webp",
+    "879": "DEC-20261207-879.webp",
+    "881": "DEC-20261207-881.webp",
+    "883": "DEC-20261207-883.webp",
+    "887": "DEC-20261207-887.webp",
+    "256": "DEC-20261207-256.webp",
+    "896": "DEC-20261207-896.webp",
+    "898": "DEC-20261207-898.webp",
+    "899": "DEC-20261207-899.webp",
+    "903": "DEC-20261207-903.webp",
+    "344": "DEC-20261207-344.webp",
+    "907": "DEC-20261207-907.webp",
+    "912": "DEC-20261207-912.webp",
+    "913": "DEC-20261207-913.webp",
+    "916": "DEC-20261207-916.webp",
+    "920": "DEC-20261207-920.webp",
+    "923": "DEC-20261207-923.webp",
+    "924": "DEC-20261207-924.webp",
+    "926": "DEC-20261207-926.webp",
+    "927": "DEC-20261207-927.webp",
+    "933": "DEC-20261207-933.webp",
+    "816": "DEC-20261207-816.webp",
+    "936": "DEC-20261207-936.webp",
+    "938": "DEC-20261207-938.webp",
+    "939": "DEC-20261207-939.webp",
+    "942": "DEC-20261207-942.webp",
+    "946": "DEC-20261207-946.webp",
+    "947": "DEC-20261207-947.webp",
+    "950": "DEC-20261207-950.webp",
+    "953": "DEC-20261207-953.webp",
+    "954": "DEC-20261207-954.webp",
+    "955": "DEC-20261207-955.webp",
+    "960": "DEC-20261207-960.webp"
   },
   "web_sources": [
     {
@@ -5782,6 +5814,262 @@
       "source_url": "https://www.vivino.com/en/poliziano-piccole-elegiae/w/1169082",
       "image_url": "https://images.vivino.com/thumbs/ecOsEU-NQX-809Zg6995Kw_pb_600x600.png",
       "identity": "Пикколе Эледжае Полициано",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 879,
+      "file": "DEC-20261207-879.webp",
+      "source_url": "https://www.kupetzeliseevs.ru/product/pate-iz-pecheni-krolika-paterria-st-b-90-g/",
+      "image_url": "https://www.kupetzeliseevs.ru/wp-content/uploads/2026/08/image_e93d49e0-e32a-11ec-8db2-ac1f6b3ea347.jpg",
+      "identity": "Пате из печени кролика, конcервы, 90г, PATERRIA",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 881,
+      "file": "DEC-20261207-881.webp",
+      "source_url": "https://polarspring.ru/products/lapochka-tarhun/",
+      "image_url": "https://polarspring.ru/media/products/51476213_1_O0cA2bc.jpg",
+      "identity": "Лапочка Тархун",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 883,
+      "file": "DEC-20261207-883.webp",
+      "source_url": "https://remma.ru/katalog_remma.pdf#page=100",
+      "image_url": "https://remma.ru/katalog_remma.pdf#page=100",
+      "identity": "Колбаса Сальсиц Граубюнден полусухая 95г, МЯСНОЕ АТЕЛЬЕ",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 887,
+      "file": "DEC-20261207-887.webp",
+      "source_url": "https://beercellar.co.nz/products/petrus-blond-330ml",
+      "image_url": "https://beercellar.co.nz/cdn/shop/files/Petrus_Blond_330ml.png?v=1742355829",
+      "identity": "Петрюс Блонд",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 256,
+      "file": "DEC-20261207-256.webp",
+      "source_url": "https://vinoterra.ru/catalog/product/bokaly-vine-vision-eva-univesal-set-of-6-glasses-gift-box/",
+      "image_url": "https://vinoterra.ru/upload/iblock/6c8/msz0axo0znt04luefiexwvp6t0032ka1/Universal-glass.jpg",
+      "identity": "Бокалы Вайн Вжен Универсал Плюс набор 6 шт 500 мл",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 896,
+      "file": "DEC-20261207-896.webp",
+      "source_url": "https://bodegaweinert.com/products/weinert-malbec-2020-magnum",
+      "image_url": "https://bodegaweinert.com/cdn/shop/files/WEINERT_1_sin_anada_1200x1200.png?v=1755865379",
+      "identity": "Вейнерт Мальбек",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 898,
+      "file": "DEC-20261207-898.webp",
+      "source_url": "https://www.cru.ru/wine/argentina/antigal-red-blend-special-mendoza-2018-750/",
+      "image_url": "https://www.cru.ru/upload/resize_cache/ram.watermark/b63/9dd/fe9/1728754/antigal_red_blend_special_mendoza_2018_0_75.webp",
+      "identity": "Ред Бленд Спесиаль",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 899,
+      "file": "DEC-20261207-899.webp",
+      "source_url": "https://vinotheque.ru/catalog/vino/krasnoe/vino_chianti_cantina_vita_docg_0_75_l/",
+      "image_url": "https://vinotheque.ru/media/iblock/fd6/kfs2dob31fy9a1jg2su9s2q2xifd3kb0/cantina_vita_chianti_docg_in_fiasco.webp",
+      "identity": "Кьянти Вита С.К",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 903,
+      "file": "DEC-20261207-903.webp",
+      "source_url": "https://amgustia.ru/mini-fouettes",
+      "image_url": "https://static.tildacdn.com/tild3961-3438-4165-b731-363964323538/_.png",
+      "identity": "Колбаски Мини Фуэт Класические 60г Amgustia",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 344,
+      "file": "DEC-20261207-344.webp",
+      "source_url": "https://mosnapitki.ru/market/bezalkogolnye_napitki/coca-cola/gazirovannyy-napitok-coca-cola-original-koka-kola-oridzhinal-0-25l-steklo-irak/",
+      "image_url": "https://mosnapitki.ru/upload/iblock/b6d/bro4979l1canzfb7xt9oul7yectxxsy2.jpg",
+      "identity": "Кока-Кола",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 907,
+      "file": "DEC-20261207-907.webp",
+      "source_url": "https://www.carrefour.it/p/valdo-cuvee-i-magredi-ribolla-gialla-brut-750-ml/8002335911060.html",
+      "image_url": "https://www.carrefour.it/on/demandware.static/-/Sites-carrefour-master-catalog-IT/default/dwcfbf96e0/large/CUVEEIMAGREDIRIBOLLAGIALLA-8002335911060-1.png",
+      "identity": "Вальдо Кюве и Магреди",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 912,
+      "file": "DEC-20261207-912.webp",
+      "source_url": "https://moivinoteki.ru/item/gaumen-spiel-gewurztraminer.htm",
+      "image_url": "https://moivinoteki.ru/photos/gaumen-spiel-gewurztraminer.webp",
+      "identity": "Гаумен Шпиль Гевюрцтраминер",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 913,
+      "file": "DEC-20261207-913.webp",
+      "source_url": "https://www.1nos.ru/item/le-vigne-di-sammarco-torre-serra-primitivo.htm",
+      "image_url": "https://www.1nos.ru/wvg/0690/2068986.jpg",
+      "identity": "Ле Винье ди Саммарко Торре Серра Примитиво",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 916,
+      "file": "DEC-20261207-916.webp",
+      "source_url": "https://www.polarspring.ru/products/lapochka-apple-schorle/",
+      "image_url": "https://www.polarspring.ru/media/products/0_0_695x600.webp",
+      "identity": "Лапочка Яблочный Шорли",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 920,
+      "file": "DEC-20261207-920.webp",
+      "source_url": "https://www.bernabei.it/mezza-bottiglia-sedara-donnafugata-375ml",
+      "image_url": "https://www.bernabei.it/ARTICOLI/L_687.png",
+      "identity": "Седара",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 923,
+      "file": "DEC-20261207-923.webp",
+      "source_url": "https://vinoteki.ru/product/vino-rozovoe-suhoe-rosavero-pinot-grigio-blush-2021-075l/",
+      "image_url": "https://vinoteki.ru/upload/iblock/5ef/c3js9327i3ygpjaerqahr29v2hiopn4g.jpeg",
+      "identity": "Росаверо Пино Гриджио Блаш",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 924,
+      "file": "DEC-20261207-924.webp",
+      "source_url": "https://remma.ru/katalog_remma.pdf#page=102",
+      "image_url": "https://remma.ru/katalog_remma.pdf#page=102",
+      "identity": "Колбаса фуэт Экстра с трюфилем 150 гр",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 926,
+      "file": "DEC-20261207-926.webp",
+      "source_url": "https://remma.ru/katalog_remma.pdf#page=102",
+      "image_url": "https://remma.ru/katalog_remma.pdf#page=102",
+      "identity": "Колбаски Мини Фуэт из марала 0,080 кг",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 927,
+      "file": "DEC-20261207-927.webp",
+      "source_url": "https://remma.ru/katalog_remma.pdf#page=100",
+      "image_url": "https://remma.ru/katalog_remma.pdf#page=100",
+      "identity": "Колбаса Саламетти Лугано полусухая 95г, МЯСНОЕ АТЕЛЬЕ",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 933,
+      "file": "DEC-20261207-933.webp",
+      "source_url": "https://loja.familiascopel.com.br/biscoito-scrocchi-sabor-pizza-laurieri-175g",
+      "image_url": "https://cdn.awsli.com.br/2500x2500/1305/1305297/produto/380006570/43d02ad70f66eb25386ea9c941c4bb40-p5bvefbnjj.jpg",
+      "identity": "Крекеры Scrocchi со вкусом пиццы 175г. Италия",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 816,
+      "file": "DEC-20261207-816.webp",
+      "source_url": "https://inkerman.ru/catalog/potseluy/bastardotk/",
+      "image_url": "https://inkerman.ru/upload/resize_cache/iblock/55d/6lbx10gh7iwoebx07xrj05qi8fudq4h0/500_750_1/bastardo.png",
+      "identity": "Инкерман Бастардо",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 936,
+      "file": "DEC-20261207-936.webp",
+      "source_url": "https://www.kaubamaja.ee/skywalker-sauvignon-blanc-marlborough-75cl-uus-meremaa-t0081423",
+      "image_url": "https://www.kaubamaja.ee/img/1600/1600/resize/3/8/3800008165940.jpg",
+      "identity": "Скайуокер Мальборо Совиньон Блан",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 938,
+      "file": "DEC-20261207-938.webp",
+      "source_url": "https://londonimport.com.py/products/alta-vista-estate-premium-malbec-750ml",
+      "image_url": "https://londonimport.com.py/cdn/shop/files/ALT0043.png?v=1688076560",
+      "identity": "Альта Виста Мальбек Премиум",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 939,
+      "file": "DEC-20261207-939.webp",
+      "source_url": "https://niva-distillery.com/",
+      "image_url": "https://niva-distillery.com/assets/images/promo/5.png",
+      "identity": "Крем де кассис нива дистиллери",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 942,
+      "file": "DEC-20261207-942.webp",
+      "source_url": "https://fruttidimare.ru/catalog/konservyi/ovoshhnyie-konservyi/brusketta-iz-vyalenyix-tomatov-s-olivkami-195gr-olivateka-turcziya",
+      "image_url": "https://fruttidimare.ru/assets/images/products/2224/500x667/tomat.webp",
+      "identity": "Брускетта из вяленых томатов с оливками, ст/б 195г, OLIVATECA",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 946,
+      "file": "DEC-20261207-946.webp",
+      "source_url": "https://www.polarspring.ru/products/lapochka-cherry-cola/",
+      "image_url": "https://www.polarspring.ru/media/products/Lapochka-Cherry_Cola.png.webp",
+      "identity": "Лапочка Черри Кола",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 947,
+      "file": "DEC-20261207-947.webp",
+      "source_url": "https://thegardenist.ru/tonics/premium-tonic-water",
+      "image_url": "https://static.tildacdn.com/tild6166-6363-4334-a138-356262346431/premium_tonic_water.png",
+      "identity": "Тоник Зе Гарденист",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 950,
+      "file": "DEC-20261207-950.webp",
+      "source_url": "https://greatwine.co.uk/frescobaldi-nipozzano-chianti-rufina-riserva-375cl-bottle-2017",
+      "image_url": "https://cdn11.bigcommerce.com/s-1ev3losdup/images/stencil/1280x1280/products/17166/16433/K632__60238.1741097321.jpg?c=2",
+      "identity": "Нипоццано Ризерва Кьянти Руфина",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 953,
+      "file": "DEC-20261207-953.webp",
+      "source_url": "https://camperdowncellars.com.au/products/darenberg-stump-jump-shiraz",
+      "image_url": "https://camperdowncellars.com.au/cdn/shop/files/The-Stump-Jump-Shiraz_New-Label_clipped_rev_1_2000x.png?v=1723002583",
+      "identity": "Стамп Джамп Шираз",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 954,
+      "file": "DEC-20261207-954.webp",
+      "source_url": "https://remma.ru/katalog_remma.pdf#page=75",
+      "image_url": "https://remma.ru/katalog_remma.pdf#page=75",
+      "identity": "Колбаски Мини Салями Милано 60г Amgustia",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 955,
+      "file": "DEC-20261207-955.webp",
+      "source_url": "https://remma.ru/shop/bakaleja/antipasti/perec-cherri-so-slivochnym-syrom-i-parme.html",
+      "image_url": "https://remma.ru/images/photos/medium/shop386.jpg",
+      "identity": "Перец Черри со сливочным сыром и пармезаном Antipasti 250 гр, AMYGA",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 960,
+      "file": "DEC-20261207-960.webp",
+      "source_url": "https://alcosta.club/catalog/gastronomiya/olivki_chernye_s_kostochkoy_aseytuna_negra_de_aragon_sarasa_388_ml_s_b/",
+      "image_url": "https://alcosta.club/upload/dev2fun.imagecompress/webp/resize_cache/iblock/70e/250_250_1/wg4tfl0405zwl6rnklj1olej5udmhk0j.webp",
+      "identity": "Оливки черные с косточкой Negra de Aragon 0,388. Испания",
       "retrieved_on": "2026-12-07"
     }
   ],
