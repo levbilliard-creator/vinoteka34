@@ -143,7 +143,7 @@
     "id": 878,
     "name_en": "Nittnaus Pinot Noir Selection",
     "price": 2140.0,
-    "image": null,
+    "image": "DEC-20261205-878.webp",
     "inventory_key": "564b76702e422163dfeb14f8858256369fe5b7b59d32bb8330b0b8f98d0b653a",
     "stock_date": "2026-12-05",
     "country": "Австрия",
@@ -154,7 +154,8 @@
     "taste": "Шелковистое, с заметными для пино нуара танинами и длительным ягодным послевкусием.",
     "pairing": "Утиная грудка, запечённая курица или грибное ризотто.",
     "characteristic_sources": [
-      "https://www.nittnaus.net/wp-content/uploads/2025/05/Pinot-Noir-Selection-2023-1.pdf"
+      "https://www.nittnaus.net/wp-content/uploads/2025/05/Pinot-Noir-Selection-2023-1.pdf",
+      "https://www.deltawines.eu/en_US/p/nittnaus-selection-pinot-noir/10042/"
     ],
     "description": "Вино красное сухое. Австрия · Бургенланд."
   },
@@ -1024,11 +1025,14 @@
     "id": 882,
     "name_en": "",
     "price": 1990.0,
-    "image": null,
+    "image": "DEC-20261205-882.webp",
     "inventory_key": "7b30a93c028958ddc183acaac6039f04c089076f43db7d04ddda386249d8dff1",
     "stock_date": "2026-12-05",
     "description": "Вино белое сухое. Новая Зеландия.",
-    "pairing": "Белая рыба, морепродукты или овощное ризотто."
+    "pairing": "Белая рыба, морепродукты или овощное ризотто.",
+    "characteristic_sources": [
+      "https://bestwine24.ru/vino-te-mana-sauvignon-blanc-2024-075-l/"
+    ]
   },
   {
     "id": 93,
@@ -3540,11 +3544,14 @@
     "id": 895,
     "name_en": "",
     "price": 1990.0,
-    "image": null,
+    "image": "DEC-20261205-895.webp",
     "inventory_key": "1fd78587b62fdb6c2cf6a75fe83ff3cff673d8314747f5b4c66895f3d8042d05",
     "stock_date": "2026-12-05",
     "description": "Вино красное сухое. ЮАР.",
-    "pairing": "Блюда из запечённого мяса, грибы или полутвёрдые сыры."
+    "pairing": "Блюда из запечённого мяса, грибы или полутвёрдые сыры.",
+    "characteristic_sources": [
+      "https://thegreatcape.co.za/products/ayama-pinotage-2019"
+    ]
   },
   {
     "id": 794,
@@ -7274,11 +7281,14 @@
     "id": 917,
     "name_en": "",
     "price": 520.0,
-    "image": null,
+    "image": "DEC-20261205-917.webp",
     "inventory_key": "5fd11925400afec091c8d05159004cdb31ba39c61989ae4ab3b76ad0afc1ee87",
     "stock_date": "2026-12-05",
     "description": "Джин.",
-    "pairing": "Подать с тоником и цитрусом."
+    "pairing": "Подать с тоником и цитрусом.",
+    "characteristic_sources": [
+      "https://kentstreetcellars.com.au/products/gordons-london-dry-gin-50ml"
+    ]
   },
   {
     "name_ru": "Майбах Шпетбургундер Розе Трокен",
@@ -7665,11 +7675,14 @@
     "id": 922,
     "name_en": "",
     "price": 1140.0,
-    "image": null,
+    "image": "DEC-20261205-922.webp",
     "inventory_key": "d46303bbe0f4a6ca87c723d095243e0b08ed0c320cfb23dd7bd12b6db0d7f1a4",
     "stock_date": "2026-12-05",
     "description": "Вино красное сухое. ЮАР.",
-    "pairing": "Блюда из запечённого мяса, грибы или полутвёрдые сыры."
+    "pairing": "Блюда из запечённого мяса, грибы или полутвёрдые сыры.",
+    "characteristic_sources": [
+      "https://fortwine.ru/product/vino-rhebokskloof-flatrock-pinotage-2023-0-75/"
+    ]
   },
   {
     "id": 474,
@@ -9146,13 +9159,16 @@
     "id": 929,
     "name_en": "Cuatro Pasos Mencía",
     "price": 2490.0,
-    "image": null,
+    "image": "DEC-20261205-929.webp",
     "inventory_key": "36f2fe4c936f45bb5fc8c2394925c5b784cb9ef04d5f128d89b35e02a48ce40e",
     "stock_date": "2026-12-05",
     "region": "Бьерсо",
     "grape": "Менсия",
     "pairing": "Жареная свинина, чоризо или печёные овощи.",
-    "description": "Вино красное сухое. Испания · Бьерсо."
+    "description": "Вино красное сухое. Испания · Бьерсо.",
+    "characteristic_sources": [
+      "https://alcornoque.mx/products/cuatro-pasos-tinto-br-martin-codax"
+    ]
   },
   {
     "id": 744,
@@ -10635,12 +10651,15 @@
     "id": 934,
     "name_en": "Blue Moon Belgian White",
     "price": 360.0,
-    "image": null,
+    "image": "DEC-20261205-934.webp",
     "inventory_key": "37a7003ec41f9e88a0c55eb4064e629fd58ffd8abed1b624af61cd35ac0f0508",
     "stock_date": "2026-12-05",
     "beer_style": "Пшеничное пиво в бельгийском стиле",
     "pairing": "Курица на гриле, рыба или салат с цитрусовой заправкой.",
-    "description": "Пшеничное пиво в бельгийском стиле."
+    "description": "Пшеничное пиво в бельгийском стиле.",
+    "characteristic_sources": [
+      "https://silpo.ua/product/pyvo-blue-moon-svitle-nefiltrovane-923145"
+    ]
   },
   {
     "name_ru": "Брускетта из зеленых оливокс вяленым томатом ст/б 150г, OLIVATECA",
@@ -11974,11 +11993,14 @@
     "id": 962,
     "name_en": "",
     "price": 4440.0,
-    "image": null,
+    "image": "DEC-20261205-962.webp",
     "inventory_key": "35242ce88561ce16b27dbda64c78e7fe924f68ecb4e4d8bd57a9de518595a1f5",
     "stock_date": "2026-12-05",
     "description": "Вино белое сухое. Франция.",
-    "pairing": "Белая рыба, морепродукты или овощное ризотто."
+    "pairing": "Белая рыба, морепродукты или овощное ризотто.",
+    "characteristic_sources": [
+      "https://www.vinopassione.com.br/por-tipo/brancos/chablis-domaine-denis-race-2023/"
+    ]
   },
   {
     "name_ru": "Пикколе Эледжае Полициано",
@@ -11991,11 +12013,14 @@
     "id": 963,
     "name_en": "",
     "price": 2440.0,
-    "image": null,
+    "image": "DEC-20261205-963.webp",
     "inventory_key": "cf81716d3253a842fccbc721029abac022d795f95f6f8580751e9845025f0d15",
     "stock_date": "2026-12-05",
     "description": "Вино красное сухое. Италия.",
-    "pairing": "Блюда из запечённого мяса, грибы или полутвёрдые сыры."
+    "pairing": "Блюда из запечённого мяса, грибы или полутвёрдые сыры.",
+    "characteristic_sources": [
+      "https://www.vivino.com/en/poliziano-piccole-elegiae/w/1169082"
+    ]
   },
   {
     "id": 191,

@@ -683,7 +683,16 @@
     "958": "DEC-20261205-958.webp",
     "961": "DEC-20261205-961.webp",
     "191": "DEC-20261205-191.webp",
-    "964": "DEC-20261205-964.webp"
+    "964": "DEC-20261205-964.webp",
+    "878": "DEC-20261205-878.webp",
+    "882": "DEC-20261205-882.webp",
+    "895": "DEC-20261205-895.webp",
+    "917": "DEC-20261205-917.webp",
+    "922": "DEC-20261205-922.webp",
+    "929": "DEC-20261205-929.webp",
+    "934": "DEC-20261205-934.webp",
+    "962": "DEC-20261205-962.webp",
+    "963": "DEC-20261205-963.webp"
   },
   "web_sources": [
     {
@@ -5701,6 +5710,78 @@
       "source_url": "https://decanter.ru/product/h-barcelona-id258757",
       "image_url": "https://static.decanter.ru/upload/images/431534/431534-bezalkogol-noe-igristoe-vino-h-barcelona-0-75-l-f.jpg",
       "identity": "Эйч Барселона",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 878,
+      "file": "DEC-20261205-878.webp",
+      "source_url": "https://www.deltawines.eu/en_US/p/nittnaus-selection-pinot-noir/10042/",
+      "image_url": "https://www.deltawines.eu/static/uploads/pictures/large/0050330_nittnaus-selection-pinot-noir.png",
+      "identity": "Ниттнаус Пино Нуар Селекшн",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 882,
+      "file": "DEC-20261205-882.webp",
+      "source_url": "https://bestwine24.ru/vino-te-mana-sauvignon-blanc-2024-075-l/",
+      "image_url": "https://bestwine24.ru/storage/optimized/product/01KGFGFXD76FZN8VF2CW2EP4BV_600x800.webp",
+      "identity": "Те Мана Совиньон Блан",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 895,
+      "file": "DEC-20261205-895.webp",
+      "source_url": "https://thegreatcape.co.za/products/ayama-pinotage-2019",
+      "image_url": "https://thegreatcape.co.za/cdn/shop/products/ayama-pinotage.png?v=1657565229",
+      "identity": "Аяма пинотаж",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 917,
+      "file": "DEC-20261205-917.webp",
+      "source_url": "https://kentstreetcellars.com.au/products/gordons-london-dry-gin-50ml",
+      "image_url": "https://kentstreetcellars.com.au/cdn/shop/files/gordons-london-dry-gin-50ml_1200x1200.png?v=1687755778",
+      "identity": "Гордонс",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 922,
+      "file": "DEC-20261205-922.webp",
+      "source_url": "https://fortwine.ru/product/vino-rhebokskloof-flatrock-pinotage-2023-0-75/",
+      "image_url": "https://fortwine.ru/upload/iblock/0f9/u5m3i4u503xqsgacmwbbq7u3pqsjqhjd.jpg",
+      "identity": "Флэтрок Пинотаж Рибоксклуф",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 929,
+      "file": "DEC-20261205-929.webp",
+      "source_url": "https://alcornoque.mx/products/cuatro-pasos-tinto-br-martin-codax",
+      "image_url": "https://alcornoque.mx/cdn/shop/products/cuatro-pasos-tinto.jpg?v=1630377410&width=1500",
+      "identity": "Куатро Пасос",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 934,
+      "file": "DEC-20261205-934.webp",
+      "source_url": "https://silpo.ua/product/pyvo-blue-moon-svitle-nefiltrovane-923145",
+      "image_url": "https://images.silpo.ua/v2/products/744x744/webp/5f39e26d-8548-484f-9d27-3cced05a48ec.png",
+      "identity": "Блю Мун",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 962,
+      "file": "DEC-20261205-962.webp",
+      "source_url": "https://www.vinopassione.com.br/por-tipo/brancos/chablis-domaine-denis-race-2023/",
+      "image_url": "https://images.tcdn.com.br/img/img_prod/802298/vinho_chablis_domaine_denis_race_2021_875_1_c0b6b2d3f9cc4a0299f5008301258a09.jpg",
+      "identity": "Шабли Домэн Дени Рас",
+      "retrieved_on": "2026-12-07"
+    },
+    {
+      "id": 963,
+      "file": "DEC-20261205-963.webp",
+      "source_url": "https://www.vivino.com/en/poliziano-piccole-elegiae/w/1169082",
+      "image_url": "https://images.vivino.com/thumbs/ecOsEU-NQX-809Zg6995Kw_pb_600x600.png",
+      "identity": "Пикколе Эледжае Полициано",
       "retrieved_on": "2026-12-07"
     }
   ],
