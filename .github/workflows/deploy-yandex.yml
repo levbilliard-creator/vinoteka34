@@ -6,6 +6,8 @@ on:
       - '*.html'
       - '*.js'
       - 'styles.css'
+      - 'robots.txt'
+      - 'sitemap.xml'
       - 'assets/**'
       - 'data/products.json'
       - 'data/products-archive.json'
