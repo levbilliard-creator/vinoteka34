@@ -10,7 +10,7 @@ from pathlib import Path
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
-RUNTIME = ['robots.txt','sitemap.xml','index.html','catalog.html','product.html','catalog/index.html','product/index.html','styles.css','app.js','product-data.js','catalog.js','product.js']
+RUNTIME = ['robots.txt','sitemap.xml','index.html','catalog.html','product.html','catalog/index.html','product/index.html','styles.css','app.js','product-data.js','catalog.js','product.js','metrika.js']
 PUBLIC_ASSETS = {'.jpg','.jpeg','.png','.webp','.avif','.gif','.svg','.mp4','.woff','.woff2'}
 BACKUP_HEADERS = ('ContentType','CacheControl','ContentEncoding','ContentDisposition','Metadata')
 
