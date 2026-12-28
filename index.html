@@ -59,6 +59,8 @@
       Дегустации каждую пятницу • Москва, Карамышевская набережная, 34
     </div>
 
+    <p id="holiday-hours" style="margin-top:12px;color:var(--gold);font-size:15px;font-weight:600">1 января 2027 года Винотека закрыта. Дегустации не будет.</p>
+
   </div>
 
 
@@ -81,5 +83,10 @@
 </main>
 
 <script src="/app.js?v=20261114-3" defer></script>
+<script>
+  if (Date.now() >= Date.parse('2027-01-02T00:00:00+03:00')) {
+    document.getElementById('holiday-hours').hidden = true;
+  }
+</script>
 </body>
 </html>
